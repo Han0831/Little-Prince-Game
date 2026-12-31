@@ -1,0 +1,1071 @@
+fileFormatVersion: 2
+guid: 42df1827720a0ef4bb5d551081da57fa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1316316618550924925
+    second: fox_running_256x256_spritesheet_0
+  - first:
+      213: 3881897496770197221
+    second: fox_running_256x256_spritesheet_1
+  - first:
+      213: -8400001881216898504
+    second: fox_running_256x256_spritesheet_2
+  - first:
+      213: -8020596351097595643
+    second: fox_running_256x256_spritesheet_3
+  - first:
+      213: -7972072283207657783
+    second: fox_running_256x256_spritesheet_4
+  - first:
+      213: 8195165301576012546
+    second: fox_running_256x256_spritesheet_5
+  - first:
+      213: -598685350335203734
+    second: fox_running_256x256_spritesheet_6
+  - first:
+      213: -8487156991427917349
+    second: fox_running_256x256_spritesheet_7
+  - first:
+      213: -8555902629118062649
+    second: fox_running_256x256_spritesheet_8
+  - first:
+      213: 9177385407488829203
+    second: fox_running_256x256_spritesheet_9
+  - first:
+      213: 6868571936367489859
+    second: fox_running_256x256_spritesheet_10
+  - first:
+      213: 8951105287073787696
+    second: fox_running_256x256_spritesheet_11
+  - first:
+      213: -8556317562037329638
+    second: fox_running_256x256_spritesheet_12
+  - first:
+      213: -1166301488753335727
+    second: fox_running_256x256_spritesheet_13
+  - first:
+      213: -6400237728273801004
+    second: fox_running_256x256_spritesheet_14
+  - first:
+      213: -7938616879976161946
+    second: fox_running_256x256_spritesheet_15
+  - first:
+      213: -5474144637342055471
+    second: fox_running_256x256_spritesheet_16
+  - first:
+      213: 8108970570011119706
+    second: fox_running_256x256_spritesheet_17
+  - first:
+      213: -3803320534566422195
+    second: fox_running_256x256_spritesheet_18
+  - first:
+      213: 6281571161071030172
+    second: fox_running_256x256_spritesheet_19
+  - first:
+      213: 2879231328772140931
+    second: fox_running_256x256_spritesheet_20
+  - first:
+      213: -2387101241547978306
+    second: fox_running_256x256_spritesheet_21
+  - first:
+      213: -4385653739374808271
+    second: fox_running_256x256_spritesheet_22
+  - first:
+      213: 1049320827831886078
+    second: fox_running_256x256_spritesheet_23
+  - first:
+      213: 3013516812773768631
+    second: fox_running_256x256_spritesheet_24
+  - first:
+      213: -3101264522819634411
+    second: fox_running_256x256_spritesheet_25
+  - first:
+      213: 2000588234933684232
+    second: fox_running_256x256_spritesheet_26
+  - first:
+      213: -8230547263428838390
+    second: fox_running_256x256_spritesheet_27
+  - first:
+      213: 5472887925162272081
+    second: fox_running_256x256_spritesheet_28
+  - first:
+      213: 5106588741822380129
+    second: fox_running_256x256_spritesheet_29
+  - first:
+      213: 814005349899000475
+    second: fox_running_256x256_spritesheet_30
+  - first:
+      213: -7354538314874209173
+    second: fox_running_256x256_spritesheet_31
+  - first:
+      213: 420634379299895633
+    second: fox_running_256x256_spritesheet_32
+  - first:
+      213: -4021134610961192483
+    second: fox_running_256x256_spritesheet_33
+  - first:
+      213: 1248624625588460949
+    second: fox_running_256x256_spritesheet_34
+  - first:
+      213: 823963918410267131
+    second: fox_running_256x256_spritesheet_35
+  - first:
+      213: 2147464437189228910
+    second: fox_running_256x256_spritesheet_36
+  - first:
+      213: 6990886698395882720
+    second: fox_running_256x256_spritesheet_37
+  - first:
+      213: 4194782245656908138
+    second: fox_running_256x256_spritesheet_38
+  - first:
+      213: -5448203866381234785
+    second: fox_running_256x256_spritesheet_39
+  - first:
+      213: 1304375482659800940
+    second: fox_running_256x256_spritesheet_40
+  - first:
+      213: 213540119035109484
+    second: fox_running_256x256_spritesheet_41
+  - first:
+      213: 3186599544499309133
+    second: fox_running_256x256_spritesheet_42
+  - first:
+      213: -1513249826379210021
+    second: fox_running_256x256_spritesheet_43
+  - first:
+      213: -8928516220625018919
+    second: fox_running_256x256_spritesheet_44
+  - first:
+      213: 3030657834514594284
+    second: fox_running_256x256_spritesheet_45
+  - first:
+      213: 6160392999782919215
+    second: fox_running_256x256_spritesheet_46
+  - first:
+      213: 3966718101267767666
+    second: fox_running_256x256_spritesheet_47
+  - first:
+      213: 1341243487223474485
+    second: fox_running_256x256_spritesheet_48
+  - first:
+      213: -895398295860250986
+    second: fox_running_256x256_spritesheet_49
+  - first:
+      213: -6845936260796233420
+    second: fox_running_256x256_spritesheet_50
+  - first:
+      213: 4601384527554589806
+    second: fox_running_256x256_spritesheet_51
+  - first:
+      213: 5258265667293155769
+    second: fox_running_256x256_spritesheet_52
+  - first:
+      213: -6496395857320843032
+    second: fox_running_256x256_spritesheet_53
+  - first:
+      213: -7237746141153141666
+    second: fox_running_256x256_spritesheet_54
+  - first:
+      213: -6076973236454727260
+    second: fox_running_256x256_spritesheet_55
+  - first:
+      213: 1259875147512408269
+    second: fox_running_256x256_spritesheet_56
+  - first:
+      213: 85380635619605584
+    second: fox_running_256x256_spritesheet_57
+  - first:
+      213: -3123267394219954275
+    second: fox_running_256x256_spritesheet_58
+  - first:
+      213: 1571440499077433868
+    second: fox_running_256x256_spritesheet_59
+  - first:
+      213: -8814863868526915465
+    second: fox_running_256x256_spritesheet_60
+  - first:
+      213: 8032634985824827646
+    second: fox_running_256x256_spritesheet_61
+  - first:
+      213: -616806657443081662
+    second: fox_running_256x256_spritesheet_62
+  - first:
+      213: 4277964651660957493
+    second: fox_running_256x256_spritesheet_63
+  - first:
+      213: 1776028094390213463
+    second: fox_running_256x256_spritesheet_64
+  - first:
+      213: 8219693406333736233
+    second: fox_running_256x256_spritesheet_65
+  - first:
+      213: 4723450604131868733
+    second: fox_running_256x256_spritesheet_66
+  - first:
+      213: 8614424446740507187
+    second: fox_running_256x256_spritesheet_67
+  - first:
+      213: -4352906532257091957
+    second: fox_running_256x256_spritesheet_68
+  - first:
+      213: -8126406676940015216
+    second: fox_running_256x256_spritesheet_69
+  - first:
+      213: -8939340940051000320
+    second: fox_running_256x256_spritesheet_70
+  - first:
+      213: 705228585763684179
+    second: fox_running_256x256_spritesheet_71
+  - first:
+      213: 8756151916413229906
+    second: fox_running_256x256_spritesheet_72
+  - first:
+      213: -2195310371920912430
+    second: fox_running_256x256_spritesheet_73
+  - first:
+      213: 5973447646975454099
+    second: fox_running_256x256_spritesheet_74
+  - first:
+      213: -2761750381832248795
+    second: fox_running_256x256_spritesheet_75
+  - first:
+      213: 8356139912995326675
+    second: fox_running_256x256_spritesheet_76
+  - first:
+      213: 5936413696335009913
+    second: fox_running_256x256_spritesheet_77
+  - first:
+      213: -5618291230444875793
+    second: fox_running_256x256_spritesheet_78
+  - first:
+      213: 6242295625573755026
+    second: fox_running_256x256_spritesheet_79
+  - first:
+      213: -6257825682599592994
+    second: fox_running_256x256_spritesheet_80
+  - first:
+      213: 6794353769329782585
+    second: fox_running_256x256_spritesheet_81
+  - first:
+      213: -6096083662998894993
+    second: fox_running_256x256_spritesheet_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76dbac8dfe744210800000000000000
+      internalID: 1316316618550924925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e63775c4354fd530800000000000000
+      internalID: 3881897496770197221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a247d4bc23d6b80800000000000000
+      internalID: -8400001881216898504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50998061d1e11b090800000000000000
+      internalID: -8020596351097595643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c69bab0f728d5190800000000000000
+      internalID: -7972072283207657783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2039b040c631bb170800000000000000
+      internalID: 8195165301576012546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a663a0988da01b7f0800000000000000
+      internalID: -598685350335203734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd947f4eeaf873a80800000000000000
+      internalID: -8487156991427917349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf4692d3e3534980800000000000000
+      internalID: -8555902629118062649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317a93c776f9c5f70800000000000000
+      internalID: 9177385407488829203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343b66de8c1125f50800000000000000
+      internalID: 6868571936367489859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f672765d6b83c70800000000000000
+      internalID: 8951105287073787696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a112459b28ad14980800000000000000
+      internalID: -8556317562037329638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15229dda9f670dfe0800000000000000
+      internalID: -1166301488753335727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0ef2032b9cd27a0800000000000000
+      internalID: -6400237728273801004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dd91d120e54d190800000000000000
+      internalID: -7938616879976161946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d30e12a47ee704b0800000000000000
+      internalID: -5474144637342055471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a501c9f25c9d88070800000000000000
+      internalID: 8108970570011119706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49383aef14e73bc0800000000000000
+      internalID: -3803320534566422195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f0af690bf9c2750800000000000000
+      internalID: 6281571161071030172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fa3a183a515f720800000000000000
+      internalID: 2879231328772140931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb983a671105fded0800000000000000
+      internalID: -2387101241547978306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13373b409270323c0800000000000000
+      internalID: -4385653739374808271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0a65ebbbfef8e00800000000000000
+      internalID: 1049320827831886078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd3c0e239922d920800000000000000
+      internalID: 3013516812773768631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b70d2095816f4d0800000000000000
+      internalID: -3101264522819634411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8084c0d666483cb10800000000000000
+      internalID: 2000588234933684232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cb2480fd837cd80800000000000000
+      internalID: -8230547263428838390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15562d2429a93fb40800000000000000
+      internalID: 5472887925162272081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_running_256x256_spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168f452a76f3ed640800000000000000
+      internalID: 5106588741822380129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d12df988a3dbf9243b5fc5d4e297f520
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      fox_running_256x256_spritesheet_0: 1316316618550924925
+      fox_running_256x256_spritesheet_1: 3881897496770197221
+      fox_running_256x256_spritesheet_10: 6868571936367489859
+      fox_running_256x256_spritesheet_11: 8951105287073787696
+      fox_running_256x256_spritesheet_12: -8556317562037329638
+      fox_running_256x256_spritesheet_13: -1166301488753335727
+      fox_running_256x256_spritesheet_14: -6400237728273801004
+      fox_running_256x256_spritesheet_15: -7938616879976161946
+      fox_running_256x256_spritesheet_16: -5474144637342055471
+      fox_running_256x256_spritesheet_17: 8108970570011119706
+      fox_running_256x256_spritesheet_18: -3803320534566422195
+      fox_running_256x256_spritesheet_19: 6281571161071030172
+      fox_running_256x256_spritesheet_2: -8400001881216898504
+      fox_running_256x256_spritesheet_20: 2879231328772140931
+      fox_running_256x256_spritesheet_21: -2387101241547978306
+      fox_running_256x256_spritesheet_22: -4385653739374808271
+      fox_running_256x256_spritesheet_23: 1049320827831886078
+      fox_running_256x256_spritesheet_24: 3013516812773768631
+      fox_running_256x256_spritesheet_25: -3101264522819634411
+      fox_running_256x256_spritesheet_26: 2000588234933684232
+      fox_running_256x256_spritesheet_27: -8230547263428838390
+      fox_running_256x256_spritesheet_28: 5472887925162272081
+      fox_running_256x256_spritesheet_29: 5106588741822380129
+      fox_running_256x256_spritesheet_3: -8020596351097595643
+      fox_running_256x256_spritesheet_4: -7972072283207657783
+      fox_running_256x256_spritesheet_5: 8195165301576012546
+      fox_running_256x256_spritesheet_6: -598685350335203734
+      fox_running_256x256_spritesheet_7: -8487156991427917349
+      fox_running_256x256_spritesheet_8: -8555902629118062649
+      fox_running_256x256_spritesheet_9: 9177385407488829203
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

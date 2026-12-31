@@ -1,0 +1,112 @@
+{
+  "version": 3,
+  "art_source": "host_image",
+  "route": "Cindy Art / Cindy Core media",
+  "model": "openai/gpt-image-2",
+  "provider": "openai",
+  "invocation_id": "d016283b-035d-4ea0-9d9a-f54e4b5bdd04",
+  "draft_invocation_id": "b6f784d2-ab3f-494d-af97-3724b6d10568",
+  "generated_media": "cindy-media://blobs/acb78f04d6a0e9e6277f71e7bfeb640bfbad86e473c7a558772565d80a0bf15e.png",
+  "source_file": "StoneSteps_Edges_Source.png",
+  "prompt_file": "StoneSteps_Edges_Prompt.txt",
+  "refinement_prompt_file": "StoneSteps_Edges_RefinePrompt.txt",
+  "layout_guide": "StoneSteps_LayoutGuide.png",
+  "previous_record": "StoneSteps_V2_Provenance.json",
+  "changes": "Each pair is one continuous L-shaped rock face with rounded weathered corners; no inner-edge crops or artificial vertical seams",
+  "processing": "magenta key and edge despill; trim surrounding transparency only; uniform scaling at top-left walking-surface anchor",
+  "generated_size": [
+    1536,
+    1024
+  ],
+  "items": [
+    {
+      "file": "StoneSteps_Entry.png",
+      "source_box": [
+        32,
+        0,
+        1504,
+        512
+      ],
+      "alpha_bbox_in_box": [
+        31,
+        31,
+        1442,
+        480
+      ],
+      "pixels": [
+        1411,
+        449
+      ],
+      "world_width": 9,
+      "high_surface_y": 2.8,
+      "low_surface_y": 1.4,
+      "low_step_width": 4,
+      "uniform_world_units_per_pixel": 0.0063784549964564135,
+      "anchor": "top-left",
+      "placement_local": [
+        20.5,
+        2.8,
+        0
+      ],
+      "painted_low_surface_y": 1.4158752657689582,
+      "painted_high_surface_y": 2.8,
+      "painted_base_y": -0.06392629340892997,
+      "connected_components": 1,
+      "visible_key_color_pixels": 0,
+      "sha256": "ddfd8d0d50bab0ca8780b9ac178f5c415a5bbf5acaa20eb4eaef4094f24c9f65"
+    },
+    {
+      "file": "StoneSteps_Exit.png",
+      "source_box": [
+        32,
+        530,
+        1504,
+        1024
+      ],
+      "alpha_bbox_in_box": [
+        31,
+        38,
+        1440,
+        463
+      ],
+      "pixels": [
+        1409,
+        425
+      ],
+      "world_width": 8,
+      "high_surface_y": 2.4,
+      "low_surface_y": 1.2,
+      "low_step_width": 2.5,
+      "uniform_world_units_per_pixel": 0.0056777856635912,
+      "anchor": "top-left",
+      "placement_local": [
+        43,
+        2.4,
+        0
+      ],
+      "painted_low_surface_y": 1.2133427963094392,
+      "painted_high_surface_y": 2.4,
+      "painted_base_y": -0.013058907026259892,
+      "connected_components": 1,
+      "visible_key_color_pixels": 0,
+      "sha256": "4f7feab9e3748e54d634c0b4a58d81752843f17330b29a0e824311add6de9b36"
+    }
+  ],
+  "verification": {
+    "play_checks_passed": 9,
+    "play_checks": [
+      "PASS four hard-cut sprite renderers are disabled",
+      "PASS each step pair renders as one continuous stone surface",
+      "PASS continuous artwork uses uniform scale",
+      "PASS all five small decorative sand piles are absent",
+      "PASS the functional buried-paw-plate sand cover is preserved",
+      "PASS Prince jumps from the low step onto the high platform",
+      "PASS Prince can dig out the paw plate and the sand cover disappears",
+      "PASS Fox contact with the uncovered plate powers the gate",
+      "PASS Prince jumps from the exit step onto the lever ledge"
+    ],
+    "unchanged_collider_documents": 8,
+    "surface_height_tolerance_world": 0.045,
+    "key_color_pixels": 0
+  }
+}

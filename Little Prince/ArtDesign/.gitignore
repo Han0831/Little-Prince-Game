@@ -1,0 +1,7 @@
+__pycache__/
+# 中间产物,可由脚本重新生成
+v4/
+v5/_scratch/
+incoming/*_cut.png
+incoming/*_q.png
+incoming/cmp_*.png

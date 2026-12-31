@@ -1,0 +1,173 @@
+{
+  "version": 2,
+  "art_source": "host_image",
+  "route": "Cindy Art / Cindy Core media",
+  "model": "openai/gpt-image-2",
+  "provider": "openai",
+  "invocation_id": "6491ceb6-fb54-4e91-894a-08cf426e15df",
+  "generated_media": "cindy-media://blobs/29e899ddafa462b1305ddc263a9d5d68a1639ae184777e6c390d3aa9f6736b19.png",
+  "source_file": "StoneSteps_StyleV2_Source.png",
+  "prompt_file": "StoneSteps_StyleV2_Prompt.txt",
+  "previous_record": "StoneSteps_V1_Provenance.json",
+  "reference": "Previous sprite sheet and in-scene gameplay screenshot",
+  "changes": "Dusty matte ochre and sand-brown palette; softer highlights and outlines; finer low-contrast weathering and pixel clusters matching the cliff",
+  "generated_size": [
+    1536,
+    1024
+  ],
+  "processing": "magenta key, edge despill and measured inner-edge crops; no anisotropic scaling",
+  "items": [
+    {
+      "file": "StoneStep_Low.png",
+      "measured_source_box": [
+        80,
+        260,
+        650,
+        440
+      ],
+      "object_alpha_bbox_in_box": [
+        36,
+        20,
+        538,
+        156
+      ],
+      "reviewed_inner_edge_crop": [
+        0,
+        0,
+        389,
+        136
+      ],
+      "pixels": [
+        389,
+        136
+      ],
+      "uniform_world_units_per_pixel": 0.010294117647058823,
+      "display_world_size": [
+        4.004411764705882,
+        1.4
+      ],
+      "collider_size": [
+        4,
+        1.4
+      ],
+      "anchor": "bottom-center",
+      "art_source": "host_image",
+      "visible_key_color_pixels": 0,
+      "sha256": "a1eb5f5d30fe4028860c6d5e61655fc89be083c66cdea3c624762b204a8bd9dd"
+    },
+    {
+      "file": "StoneStep_High.png",
+      "measured_source_box": [
+        770,
+        135,
+        1420,
+        440
+      ],
+      "object_alpha_bbox_in_box": [
+        30,
+        28,
+        615,
+        281
+      ],
+      "reviewed_inner_edge_crop": [
+        133,
+        0,
+        585,
+        253
+      ],
+      "pixels": [
+        452,
+        253
+      ],
+      "uniform_world_units_per_pixel": 0.011067193675889327,
+      "display_world_size": [
+        5.002371541501976,
+        2.8
+      ],
+      "collider_size": [
+        5,
+        2.8
+      ],
+      "anchor": "bottom-center",
+      "art_source": "host_image",
+      "visible_key_color_pixels": 0,
+      "sha256": "48c6c74eb177d5d06eb7a363dd0643b9d28eba21930d7bd61853cec9c3de27e4"
+    },
+    {
+      "file": "StoneStep_Lever.png",
+      "measured_source_box": [
+        60,
+        615,
+        605,
+        860
+      ],
+      "object_alpha_bbox_in_box": [
+        30,
+        30,
+        514,
+        222
+      ],
+      "reviewed_inner_edge_crop": [
+        0,
+        0,
+        400,
+        192
+      ],
+      "pixels": [
+        400,
+        192
+      ],
+      "uniform_world_units_per_pixel": 0.0062499999999999995,
+      "display_world_size": [
+        2.5,
+        1.2
+      ],
+      "collider_size": [
+        2.5,
+        1.2
+      ],
+      "anchor": "bottom-center",
+      "art_source": "host_image",
+      "visible_key_color_pixels": 0,
+      "sha256": "48a58a73dde2fb80341922f7fae96d2ee168ab41331ee05613a1c954dc1e0f58"
+    },
+    {
+      "file": "StoneStep_Ledge.png",
+      "measured_source_box": [
+        650,
+        600,
+        1495,
+        860
+      ],
+      "object_alpha_bbox_in_box": [
+        25,
+        30,
+        817,
+        237
+      ],
+      "reviewed_inner_edge_crop": [
+        318,
+        0,
+        792,
+        207
+      ],
+      "pixels": [
+        474,
+        207
+      ],
+      "uniform_world_units_per_pixel": 0.011594202898550725,
+      "display_world_size": [
+        5.495652173913044,
+        2.4
+      ],
+      "collider_size": [
+        5.5,
+        2.4
+      ],
+      "anchor": "bottom-center",
+      "art_source": "host_image",
+      "visible_key_color_pixels": 0,
+      "sha256": "859aa89b86dcd58971393553c48e125002a4b14117872f9007810b29503ec012"
+    }
+  ]
+}

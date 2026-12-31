@@ -1,0 +1,16 @@
+art_source: api
+route: Cindy Art / Cindy Core media image.edit
+provider: openai
+model: openai/gpt-image-2
+invocation_id: 40e68691-1f63-4db8-90aa-01fa111b406f
+managed_result: cindy-media://blobs/07534c708577a85548350525db46e804bda2e6b2e652a6cd0fdbc9ad6b31fadd.png
+edit_target: cindy-media://blobs/e79a60b749dc31004eb5a41df867864f3ad56e54c4407610b98e9f8e93b69d09.png
+scene_reference: cindy-media://blobs/49a0e955941679e6d953905f6678feaa6c7f2b2f6ca78cd1532e01606d6bc742.png
+reference_canvas: 1760x960, room x=22.5..44.5, y=-10.25..1.75
+received_dimensions: 1698x926, original PNG retained without raster edits
+native_fitting: Unified surface mapped to the reference world rectangle; bridge contact shoulders raised locally to support wooden posts. Central pillar top and all colliders preserved.
+color_treatment: Already painted from calibrated scene reference; no second legacy color grade.
+estimateUsd: not reported by provider
+
+Prompt:
+Precisely refine IMAGE 1, an isolated transparent composite of a desert game's connected bedrock, two small bridge stone footings, and central sandstone pillar. IMAGE 2 is the authorized in-game context/style reference. Output ONLY the revised isolated geology asset from image 1, never the game screenshot. The task is to remove the pasted-on joins: make the TWO BRIDGE FOOTINGS and the FOOT OF THE TALL CENTRAL PILLAR genuinely grow out of the SAME continuous sandstone formation. Repaint those three lower junctions with continuous rock faces, coherent crevice paths, shared shading and convincing structural roots. Remove doubled outlines, vertical cut seams, transparent/ghosted overlaps and the impression of loose stones stacked on a flat rock shelf. Keep enough medium-sized rounded polygon rock detail for the existing illustrated style, but simplify the tiny upright rock piles into naturally worn supporting shoulders, not small props resting on top. Remove the two short brown wooden slivers at the tops of the small footing clusters: this image must contain ONLY STONE. Let stone reach those same contact heights so the separately rendered wooden bridge posts remain supported. Preserve the warm muted yellow-brown palette, clean brown rock outlines and soft painted highlights already present in image 1; match the reference cliffs. Do not brighten or saturate the palette. CRITICAL GEOMETRY: preserve image 1's canvas proportions (1760:960 = 11:6), pixel alignment, original overall silhouette and fully transparent upper negative space. In particular keep the tall central pillar's top ledge, width, x-position and y-position EXACTLY unchanged, and preserve both bridge-support contact locations. Keep the valley gaps above the rock fully transparent; do not add platforms, ramps, piles or new landing ledges. The base remains one solid opaque connected rock mass, cropped by the side and bottom canvas edges; lower 35% must be opaque across the full image width. Only localized silhouette improvements at the footing roots are allowed; do not move or enlarge the supports. Absolutely no wood, bridge, cloth, windmill, characters, sky, ground scenery, plants, lettering, grids, checkerboard, shadow outside the asset, or watermark. True PNG alpha. This must look like ONE deliberately painted geological object with natural load-bearing connections, not a crossfade of separate sprites.

@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73b6d3bb7d72f4d16b2dd576f6ecb81e, type: 3}
+  m_Name: Level02JourneyUI
+  m_EditorClassIdentifier: Assembly-CSharp::LittlePrince.UI.LevelUIConfig
+  levelTitle: "Chapter II \xB7 The Desert Planet"
+  chapterNumber: Chapter II
+  chapterName: The Desert Planet
+  prince:
+    displayName: Prince
+    portrait: {fileID: -1884987518, guid: 2a66bee1b821e5b47bcde4be020ee182, type: 3}
+    accent: {r: 0.95, g: 0.76, b: 0.31, a: 1}
+    controls:
+    - action: Move
+      label: to move
+    - action: Jump
+      label: to jump, hold to glide
+    - action: Interact
+      label: to interact
+  fox:
+    displayName: Fox
+    portrait: {fileID: 4257828470266745602, guid: 43969b853ae6d8f41940b1d631d30833, type: 3}
+    accent: {r: 0.94, g: 0.54, b: 0.24, a: 1}
+    controls:
+    - action: Move
+      label: to move
+    - action: Jump
+      label: to jump, 2x to double jump
+    - action: Special 1
+      label: to interact
+  sectionHints:
+  - 'Fox: stand on Prince, then double-jump to the paw plate. Prince: climb the ramp.'
+  - 'Push the stone into the pit together. Climb onto it. Prince: hold jump to glide.
+    Fox: double-jump to the far bank.'
+  - 'Prince: press E to dig the sand. Fox: hold the paw plate. Prince: cross the
+    gate and pull the lever on the ledge.'
+  - 'Hold E or J at the windmill. Cross the bridge, then jump from the pillar. Prince:
+    hold jump to glide.'
+  - 'Fox: double-jump onto the ledge and hold J. Prince: hold E at the lower sundial.'
+  waiting: Waiting for both travellers...
+  welcome: A new planet. The journey continues together.
+  checkpointSaved: Checkpoint saved!
+  returned: Back at the checkpoint
+  regroup: Backspace to teleport to last checkpoint
+  ending: Together, they cross the desert.
+  credits: "Music: Childhood, Moonlight, Amberlight \u2014 Scott Buckley\nCC BY 4.0
+    \xB7 www.scottbuckley.com.au\ncreativecommons.org/licenses/by/4.0/ \xB7 Playback
+    fades applied"
+  sharedNotes:
+  - Esc to pause
+  - You need both player in checkpoint to save your progress!
+  introFooter: "Start walking when you're both ready  \xB7  Enter to close"
+  mainMenuScene: MainMenu

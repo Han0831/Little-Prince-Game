@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b84176814124bb0488a075c3cad46b4a, type: 3}
+  m_Name: Test
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Test
+  portraits:
+  - {fileID: 21300000, guid: 031123c821fc3fb409e1ab6095221be7, type: 3}
+  dialogueLines:
+  - Hi
+  - Test
+  autoProgessLines: 
+  endDialogueLines: 0001
+  autoProgressDelay: 2
+  typingSpeed: 0.03
+  typingSpeeds: []
+  voiceSounds: []
+  voicePitches: []
+  voicePitch: 1
+  choices: []
+  drinkWater: 0
+  addAdditional: 0
+  allowDuringCutscene: 0
+  drinkWaterLines: 
+  addAdditionalLines: 

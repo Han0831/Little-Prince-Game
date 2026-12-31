@@ -1,0 +1,167 @@
+{
+  "art_source": "host_image",
+  "route": "Cindy Art / Cindy Core media",
+  "model": "openai/gpt-image-2",
+  "provider": "openai",
+  "invocation_id": "98afe36c-c715-42c2-89b1-21bd724f888f",
+  "reference": "user-provided Level02 gameplay screenshot",
+  "generated_size": [
+    1536,
+    1024
+  ],
+  "requested_size": [
+    2048,
+    2048
+  ],
+  "processing": "magenta key and edge despill; measured extraction and reviewed inner-edge horizontal crops; no anisotropic resize",
+  "items": [
+    {
+      "file": "StoneStep_Low.png",
+      "measured_source_box": [
+        80,
+        260,
+        650,
+        440
+      ],
+      "object_alpha_bbox_in_box": [
+        37,
+        21,
+        539,
+        157
+      ],
+      "reviewed_inner_edge_crop": [
+        0,
+        0,
+        389,
+        136
+      ],
+      "pixels": [
+        389,
+        136
+      ],
+      "uniform_world_units_per_pixel": 0.010294117647058823,
+      "display_world_size": [
+        4.004411764705882,
+        1.4
+      ],
+      "collider_size": [
+        4,
+        1.4
+      ],
+      "anchor": "bottom-center",
+      "art_source": "host_image",
+      "sha256": "4b8d0b1c8f5583fb8177b811a27029380ed988f8252f75d3ce5aaf74e3757868"
+    },
+    {
+      "file": "StoneStep_High.png",
+      "measured_source_box": [
+        770,
+        135,
+        1420,
+        440
+      ],
+      "object_alpha_bbox_in_box": [
+        31,
+        26,
+        615,
+        282
+      ],
+      "reviewed_inner_edge_crop": [
+        127,
+        0,
+        584,
+        256
+      ],
+      "pixels": [
+        457,
+        256
+      ],
+      "uniform_world_units_per_pixel": 0.0109375,
+      "display_world_size": [
+        4.9984375,
+        2.8
+      ],
+      "collider_size": [
+        5,
+        2.8
+      ],
+      "anchor": "bottom-center",
+      "art_source": "host_image",
+      "sha256": "00219f7882b9f73828c55ac31211b4df9c331b40c7ba7d2be30149d8aa29c187"
+    },
+    {
+      "file": "StoneStep_Lever.png",
+      "measured_source_box": [
+        60,
+        615,
+        605,
+        860
+      ],
+      "object_alpha_bbox_in_box": [
+        30,
+        31,
+        514,
+        222
+      ],
+      "reviewed_inner_edge_crop": [
+        0,
+        0,
+        398,
+        191
+      ],
+      "pixels": [
+        398,
+        191
+      ],
+      "uniform_world_units_per_pixel": 0.006282722513089005,
+      "display_world_size": [
+        2.500523560209424,
+        1.2
+      ],
+      "collider_size": [
+        2.5,
+        1.2
+      ],
+      "anchor": "bottom-center",
+      "art_source": "host_image",
+      "sha256": "4cd143a0a3bb0eade4728c732ddb20f255dcc51482e15cec378d47892b09c993"
+    },
+    {
+      "file": "StoneStep_Ledge.png",
+      "measured_source_box": [
+        650,
+        600,
+        1495,
+        860
+      ],
+      "object_alpha_bbox_in_box": [
+        26,
+        29,
+        816,
+        237
+      ],
+      "reviewed_inner_edge_crop": [
+        313,
+        0,
+        790,
+        208
+      ],
+      "pixels": [
+        477,
+        208
+      ],
+      "uniform_world_units_per_pixel": 0.011538461538461537,
+      "display_world_size": [
+        5.503846153846153,
+        2.4
+      ],
+      "collider_size": [
+        5.5,
+        2.4
+      ],
+      "anchor": "bottom-center",
+      "art_source": "host_image",
+      "sha256": "540c1e12b42163b17affe91954cc620cfcf0f77f89fe5ff5c630fb9c279a27f7"
+    }
+  ]
+}

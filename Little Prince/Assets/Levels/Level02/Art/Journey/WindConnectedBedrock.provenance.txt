@@ -1,0 +1,13 @@
+art_source: api
+route: Cindy Art / Cindy Core media
+provider: openai
+model: openai/gpt-image-2
+invocation_id: 7c58fce3-ec17-4504-a944-6f99e84eb730
+managed_result: cindy-media://blobs/d85866eeded3a28d4be81e59cfe8c3edabda5c5efbd1f513ed70cc4578dbce4b.png
+reference_images: none; text-only generation
+requested_dimensions: 1536x1024
+received_dimensions: 1774x887; original received PNG preserved without raster edits
+estimateUsd: not reported by provider
+
+Prompt:
+Create a production-ready 2D side-view fantasy desert platform-game terrain sprite: ONE continuous, solid golden sandstone bedrock foundation, with three short irregular rock buttresses growing from the same broad connected rock mass. The rock must NOT be a floating island. The entire lower half is one solid connected rock formation, continuing beyond and cropped by the bottom edge of the canvas. Three short upper buttresses are located at approximately 17%, 51%, and 83% of the canvas width. Their upper ends are staggered: the left buttress is tallest, central buttress slightly lower, right buttress between those heights. The left and right sides of the broad base extend fully to and are cropped by the canvas edges so they can tuck under adjoining cliffs. Leave transparent air between the short upper buttresses, but they MUST all join one broad shared solid mass by about 40% down the image. The lower 60% of the image must be filled with connected sandstone, no holes. Warm honey-gold and ochre boulders, amber shadows, pale sandy highlights, irregular angular rock faces and coherent vertical geological cracks. Charming carefully painted game illustration with restrained pixel-like hard edges, thin brown outlines, readable chunky rock clusters, soft hand-painted shading, warm sunlight from upper left. Pure orthographic front side elevation. No perspective top plane, no isometric view. No buildings, bridges, characters, text, labels, sky, sand dunes, vegetation, isolated stones, pedestal, ground shadow, decorative border, or watermark. Transparent background in the upper gaps. Preserve large solid stone areas rather than many small brick-like tiles. This is a terrain construction asset, not a full scene.

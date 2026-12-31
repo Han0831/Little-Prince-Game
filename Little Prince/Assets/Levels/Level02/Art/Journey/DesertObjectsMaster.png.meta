@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 9bdd156e670f44ee2b7b6d3117c7dca0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6321897450819022487
+    second: DesertObjectsMaster_0
+  - first:
+      213: -2492402657223295490
+    second: DesertObjectsMaster_1
+  - first:
+      213: 4288824268755292518
+    second: DesertObjectsMaster_2
+  - first:
+      213: 8162459549596494774
+    second: DesertObjectsMaster_3
+  - first:
+      213: -4192348218579609151
+    second: DesertObjectsMaster_4
+  - first:
+      213: -3735188679813519813
+    second: DesertObjectsMaster_5
+  - first:
+      213: 7113839694496029688
+    second: DesertObjectsMaster_6
+  - first:
+      213: 564981641114218808
+    second: DesertObjectsMaster_7
+  - first:
+      213: -7239092033239773884
+    second: DesertObjectsMaster_8
+  - first:
+      213: 5196027097830523758
+    second: DesertObjectsMaster_9
+  - first:
+      213: 6336406064262751771
+    second: DesertObjectsMaster_10
+  - first:
+      213: 4937330051594837472
+    second: DesertObjectsMaster_11
+  - first:
+      213: 5016249545751619987
+    second: DesertObjectsMaster_12
+  - first:
+      213: 2223806928841745672
+    second: DesertObjectsMaster_13
+  - first:
+      213: -4012671063455348717
+    second: DesertObjectsMaster_14
+  - first:
+      213: 1277267739466214474
+    second: DesertObjectsMaster_15
+  - first:
+      213: -6920196496603332735
+    second: DesertObjectsMaster_16
+  - first:
+      213: -2016785405034134939
+    second: DesertObjectsMaster_17
+  - first:
+      213: 2503337298269576023
+    second: DesertObjectsMaster_18
+  - first:
+      213: 215559252938914584
+    second: DesertObjectsMaster_19
+  - first:
+      213: -4197519014319082444
+    second: DesertObjectsMaster_20
+  - first:
+      213: -4951252734116638415
+    second: DesertObjectsMaster_21
+  - first:
+      213: -8581713974646863706
+    second: DesertObjectsMaster_22
+  - first:
+      213: 2298415551695309638
+    second: DesertObjectsMaster_23
+  - first:
+      213: -2614197184134890107
+    second: DesertObjectsMaster_24
+  - first:
+      213: 8306462111754987820
+    second: DesertObjectsMaster_25
+  - first:
+      213: 2969377340919933193
+    second: DesertObjectsMaster_26
+  - first:
+      213: -7224238490502694684
+    second: DesertObjectsMaster_27
+  - first:
+      213: 2239061481797622139
+    second: DesertObjectsMaster_28
+  - first:
+      213: 6837400269906344483
+    second: DesertObjectsMaster_29
+  - first:
+      213: -4784369207610243711
+    second: DesertObjectsMaster_30
+  - first:
+      213: -6513726728552160088
+    second: DesertObjectsMaster_31
+  - first:
+      213: -1807654231362011767
+    second: DesertObjectsMaster_32
+  - first:
+      213: 6974127640749843669
+    second: DesertObjectsMaster_33
+  - first:
+      213: -8548886769327476528
+    second: DesertObjectsMaster_34
+  - first:
+      213: -892903282588263783
+    second: DesertObjectsMaster_35
+  - first:
+      213: 1097475264625678056
+    second: DesertObjectsMaster_36
+  - first:
+      213: 2074990694786522307
+    second: DesertObjectsMaster_37
+  - first:
+      213: -3345556854275416470
+    second: DesertObjectsMaster_38
+  - first:
+      213: 6397647634950634980
+    second: DesertObjectsMaster_39
+  - first:
+      213: 222149089347830063
+    second: DesertObjectsMaster_40
+  - first:
+      213: 6701856169416586457
+    second: DesertObjectsMaster_41
+  - first:
+      213: -7089156489765133438
+    second: DesertObjectsMaster_42
+  - first:
+      213: -6759829535260128153
+    second: DesertObjectsMaster_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DesertObjectsMaster_0
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 975
+        width: 43
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ee3869c34ebb750800000000000000
+      internalID: 6321897450819022487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_1
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 335
+        width: 623
+        height: 674
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd37f21df4396dd0800000000000000
+      internalID: -2492402657223295490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_2
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 999
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661db3303f6f48b30800000000000000
+      internalID: 4288824268755292518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 865
+        width: 215
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bba13bb6b1e64170800000000000000
+      internalID: 8162459549596494774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_4
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 934
+        width: 105
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c912d8d189c1d5c0800000000000000
+      internalID: -4192348218579609151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_5
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 953
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36a7a28fa1f92cc0800000000000000
+      internalID: -3735188679813519813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_6
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 339
+        width: 745
+        height: 605
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb528be28f69b260800000000000000
+      internalID: 7113839694496029688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_7
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 917
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831fa372fc737d700800000000000000
+      internalID: 564981641114218808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_8
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 927
+        width: 89
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d026e6624998b90800000000000000
+      internalID: -7239092033239773884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_9
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 913
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e630e71ad1ffb1840800000000000000
+      internalID: 5196027097830523758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_10
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 871
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1623056ebf6fe750800000000000000
+      internalID: 6336406064262751771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_11
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 743
+        width: 19
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eddb28d58be48440800000000000000
+      internalID: 4937330051594837472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_12
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 703
+        width: 109
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3996d37726c4d9540800000000000000
+      internalID: 5016249545751619987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_13
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 662
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8052aaa9e9c8cde10800000000000000
+      internalID: 2223806928841745672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_14
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 583
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31841468de02058c0800000000000000
+      internalID: -4012671063455348717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_15
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 503
+        width: 25
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c23f5ed34c9b110800000000000000
+      internalID: 1277267739466214474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_16
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 535
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f3e0c73f586ff90800000000000000
+      internalID: -6920196496603332735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_17
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 435
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5628fb80c50f204e0800000000000000
+      internalID: -2016785405034134939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_18
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 417
+        width: 65
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b18507204adb220800000000000000
+      internalID: 2503337298269576023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_19
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 441
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81bf87b9ff1ddf200800000000000000
+      internalID: 215559252938914584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_20
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 403
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434309522ba6fb5c0800000000000000
+      internalID: -4197519014319082444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_21
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 421
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131dbc50fdd994bb0800000000000000
+      internalID: -4951252734116638415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_22
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 417
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a80b21ab90a7e880800000000000000
+      internalID: -8581713974646863706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_23
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 413
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b480944cc95ef10800000000000000
+      internalID: 2298415551695309638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_24
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 419
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d30daf28188bbd0800000000000000
+      internalID: -2614197184134890107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_25
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 409
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29a567f74b764370800000000000000
+      internalID: 8306462111754987820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_26
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 413
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90960a985f8553920800000000000000
+      internalID: 2969377340919933193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_27
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 415
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8f1e85e595ebb90800000000000000
+      internalID: -7224238490502694684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_28
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 391
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b799eccfd8eb21f10800000000000000
+      internalID: 2239061481797622139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_29
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 399
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a7de2c15353ee50800000000000000
+      internalID: 6837400269906344483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_30
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 383
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185031aed818a9db0800000000000000
+      internalID: -4784369207610243711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 973
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a46ea43d089a95a0800000000000000
+      internalID: -6513726728552160088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 329
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d7feecd0ce9e6e0800000000000000
+      internalID: -1807654231362011767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_33
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 508
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4a025832419c060800000000000000
+      internalID: 6974127640749843669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_34
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 343
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0f239f6c04c5980800000000000000
+      internalID: -8548886769327476528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_35
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 27
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99adb8ef135cb93f0800000000000000
+      internalID: -892903282588263783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_36
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 44
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e69ac140f30b3f00800000000000000
+      internalID: 1097475264625678056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_37
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 41
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccddfa0b09dbcc10800000000000000
+      internalID: 2074990694786522307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_38
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 21
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e5a0d34c13291d0800000000000000
+      internalID: -3345556854275416470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_39
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 33
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edb957b0a209c850800000000000000
+      internalID: 6397647634950634980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_40
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 31
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2101c57b6b351300800000000000000
+      internalID: 222149089347830063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_41
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 35
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4f5d99da6c10d50800000000000000
+      internalID: 6701856169416586457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_42
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 15
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283e4668bb14e9d90800000000000000
+      internalID: -7089156489765133438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DesertObjectsMaster_43
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 17
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c40a05ad24032a0800000000000000
+      internalID: -6759829535260128153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DesertObjectsMaster_0: 6321897450819022487
+      DesertObjectsMaster_1: -2492402657223295490
+      DesertObjectsMaster_10: 6336406064262751771
+      DesertObjectsMaster_11: 4937330051594837472
+      DesertObjectsMaster_12: 5016249545751619987
+      DesertObjectsMaster_13: 2223806928841745672
+      DesertObjectsMaster_14: -4012671063455348717
+      DesertObjectsMaster_15: 1277267739466214474
+      DesertObjectsMaster_16: -6920196496603332735
+      DesertObjectsMaster_17: -2016785405034134939
+      DesertObjectsMaster_18: 2503337298269576023
+      DesertObjectsMaster_19: 215559252938914584
+      DesertObjectsMaster_2: 4288824268755292518
+      DesertObjectsMaster_20: -4197519014319082444
+      DesertObjectsMaster_21: -4951252734116638415
+      DesertObjectsMaster_22: -8581713974646863706
+      DesertObjectsMaster_23: 2298415551695309638
+      DesertObjectsMaster_24: -2614197184134890107
+      DesertObjectsMaster_25: 8306462111754987820
+      DesertObjectsMaster_26: 2969377340919933193
+      DesertObjectsMaster_27: -7224238490502694684
+      DesertObjectsMaster_28: 2239061481797622139
+      DesertObjectsMaster_29: 6837400269906344483
+      DesertObjectsMaster_3: 8162459549596494774
+      DesertObjectsMaster_30: -4784369207610243711
+      DesertObjectsMaster_31: -6513726728552160088
+      DesertObjectsMaster_32: -1807654231362011767
+      DesertObjectsMaster_33: 6974127640749843669
+      DesertObjectsMaster_34: -8548886769327476528
+      DesertObjectsMaster_35: -892903282588263783
+      DesertObjectsMaster_36: 1097475264625678056
+      DesertObjectsMaster_37: 2074990694786522307
+      DesertObjectsMaster_38: -3345556854275416470
+      DesertObjectsMaster_39: 6397647634950634980
+      DesertObjectsMaster_4: -4192348218579609151
+      DesertObjectsMaster_40: 222149089347830063
+      DesertObjectsMaster_41: 6701856169416586457
+      DesertObjectsMaster_42: -7089156489765133438
+      DesertObjectsMaster_43: -6759829535260128153
+      DesertObjectsMaster_5: -3735188679813519813
+      DesertObjectsMaster_6: 7113839694496029688
+      DesertObjectsMaster_7: 564981641114218808
+      DesertObjectsMaster_8: -7239092033239773884
+      DesertObjectsMaster_9: 5196027097830523758
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

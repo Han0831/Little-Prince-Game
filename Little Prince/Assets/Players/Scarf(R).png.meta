@@ -1,0 +1,3146 @@
+fileFormatVersion: 2
+guid: c0966d407e3fc824abcc63c3f12c368c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -493350358118727236
+    second: Scarf(R)_0
+  - first:
+      213: 2369105536676772640
+    second: Scarf(R)_1
+  - first:
+      213: -2935085644781518783
+    second: Scarf(R)_2
+  - first:
+      213: 3405467884003026442
+    second: Scarf(R)_3
+  - first:
+      213: -2248315735889766358
+    second: Scarf(R)_4
+  - first:
+      213: 2770187919520546035
+    second: Scarf(R)_5
+  - first:
+      213: 4097311467080513514
+    second: Scarf(R)_6
+  - first:
+      213: -869953456502143897
+    second: Scarf(R)_7
+  - first:
+      213: -5331860317868871865
+    second: Scarf(R)_8
+  - first:
+      213: 4131275048724078595
+    second: Scarf(R)_9
+  - first:
+      213: 551363474773467663
+    second: Scarf(R)_10
+  - first:
+      213: -3228780152916209023
+    second: Scarf(R)_11
+  - first:
+      213: 1047478633573296429
+    second: Scarf(R)_12
+  - first:
+      213: -8277660104000344663
+    second: Scarf(R)_13
+  - first:
+      213: -4816375817306600984
+    second: Scarf(R)_14
+  - first:
+      213: -1361702522292031439
+    second: Scarf(R)_15
+  - first:
+      213: -4327066750425981525
+    second: Scarf(R)_16
+  - first:
+      213: -6720619379056319988
+    second: Scarf(R)_17
+  - first:
+      213: -7963774312390020001
+    second: Scarf(R)_18
+  - first:
+      213: -3718943217003824942
+    second: Scarf(R)_19
+  - first:
+      213: -2473750810610490174
+    second: Scarf(R)_20
+  - first:
+      213: 847532928105571281
+    second: Scarf(R)_21
+  - first:
+      213: 1312144001603608335
+    second: Scarf(R)_22
+  - first:
+      213: 7765266524527986409
+    second: Scarf(R)_23
+  - first:
+      213: 1056543078870537961
+    second: Scarf(R)_24
+  - first:
+      213: 3549131492634395093
+    second: Scarf(R)_25
+  - first:
+      213: 4719340943835368273
+    second: Scarf(R)_26
+  - first:
+      213: 8232614022379925518
+    second: Scarf(R)_27
+  - first:
+      213: 4942919723766229537
+    second: Scarf(R)_28
+  - first:
+      213: 6500281373611771856
+    second: Scarf(R)_29
+  - first:
+      213: 4157943432044280927
+    second: Scarf(R)_30
+  - first:
+      213: 6736439891474062388
+    second: Scarf(R)_31
+  - first:
+      213: 4632613327318959586
+    second: Scarf(R)_32
+  - first:
+      213: -5197581715391812843
+    second: Scarf(R)_33
+  - first:
+      213: 1457179584094944157
+    second: Scarf(R)_34
+  - first:
+      213: -1948101988481676259
+    second: Scarf(R)_35
+  - first:
+      213: 1541766681643068718
+    second: Scarf(R)_36
+  - first:
+      213: -2812809108232963525
+    second: Scarf(R)_37
+  - first:
+      213: -797418544878191633
+    second: Scarf(R)_38
+  - first:
+      213: -6978331454994632315
+    second: Scarf(R)_39
+  - first:
+      213: 7735731194679314816
+    second: Scarf(R)_40
+  - first:
+      213: 5842851350374187489
+    second: Scarf(R)_41
+  - first:
+      213: -4474276504412797622
+    second: Scarf(R)_42
+  - first:
+      213: 3945474160301741414
+    second: Scarf(R)_43
+  - first:
+      213: -5691386714195771483
+    second: Scarf(R)_44
+  - first:
+      213: -4105645909415991025
+    second: Scarf(R)_45
+  - first:
+      213: -7438172984611754054
+    second: Scarf(R)_46
+  - first:
+      213: 4081933219349330450
+    second: Scarf(R)_47
+  - first:
+      213: -7583295646003380755
+    second: Scarf(R)_48
+  - first:
+      213: -5357260577601653041
+    second: Scarf(R)_49
+  - first:
+      213: 4928629591247662328
+    second: Scarf(R)_50
+  - first:
+      213: -4453807078674246361
+    second: Scarf(R)_51
+  - first:
+      213: -4602290022399830338
+    second: Scarf(R)_52
+  - first:
+      213: 6225209959360547949
+    second: Scarf(R)_53
+  - first:
+      213: 7023072668904558193
+    second: Scarf(R)_54
+  - first:
+      213: 2981824086458604880
+    second: Scarf(R)_55
+  - first:
+      213: -2105779587506633819
+    second: Scarf(R)_56
+  - first:
+      213: -8424472178628248574
+    second: Scarf(R)_57
+  - first:
+      213: 8413423591468404475
+    second: Scarf(R)_58
+  - first:
+      213: 2213815293182863067
+    second: Scarf(R)_59
+  - first:
+      213: -8034232080367400696
+    second: Scarf(R)_60
+  - first:
+      213: -2065125049531231382
+    second: Scarf(R)_61
+  - first:
+      213: 6373838296205583183
+    second: Scarf(R)_62
+  - first:
+      213: -221310472792601349
+    second: Scarf(R)_63
+  - first:
+      213: -4517589765428622331
+    second: Scarf(R)_64
+  - first:
+      213: -6897583593567340797
+    second: Scarf(R)_65
+  - first:
+      213: -8949994973581585649
+    second: Scarf(R)_66
+  - first:
+      213: 3991142430029003904
+    second: Scarf(R)_67
+  - first:
+      213: 490027984911723464
+    second: Scarf(R)_68
+  - first:
+      213: 8172291055086547647
+    second: Scarf(R)_69
+  - first:
+      213: 3281434053530752362
+    second: Scarf(R)_70
+  - first:
+      213: -4496255071784992496
+    second: Scarf(R)_71
+  - first:
+      213: 5436131578568264813
+    second: Scarf(R)_72
+  - first:
+      213: 7458170077999862316
+    second: Scarf(R)_73
+  - first:
+      213: 2321691971210307413
+    second: Scarf(R)_74
+  - first:
+      213: 6142771504328867320
+    second: Scarf(R)_75
+  - first:
+      213: -5587470862890332670
+    second: Scarf(R)_76
+  - first:
+      213: 7906842214248127571
+    second: Scarf(R)_77
+  - first:
+      213: 7487111413225876532
+    second: Scarf(R)_78
+  - first:
+      213: 489896214592433346
+    second: Scarf(R)_79
+  - first:
+      213: 7005093314155667560
+    second: Scarf(R)_80
+  - first:
+      213: -4587557214627697372
+    second: Scarf(R)_81
+  - first:
+      213: -3500849713970913424
+    second: Scarf(R)_82
+  - first:
+      213: 6193240410274799360
+    second: Scarf(R)_83
+  - first:
+      213: 5605485127866174270
+    second: Scarf(R)_84
+  - first:
+      213: 2234259494530423926
+    second: Scarf(R)_85
+  - first:
+      213: 1569331939175430497
+    second: Scarf(R)_86
+  - first:
+      213: 1207049873972880921
+    second: Scarf(R)_87
+  - first:
+      213: -7116727814630833322
+    second: Scarf(R)_88
+  - first:
+      213: -2447867709376483504
+    second: Scarf(R)_89
+  - first:
+      213: 6218403583425098983
+    second: Scarf(R)_90
+  - first:
+      213: -6168660009562302890
+    second: Scarf(R)_91
+  - first:
+      213: 2325896165490914702
+    second: Scarf(R)_92
+  - first:
+      213: -5600136901298549988
+    second: Scarf(R)_93
+  - first:
+      213: -6260858946599903777
+    second: Scarf(R)_94
+  - first:
+      213: -5739438514404558648
+    second: Scarf(R)_95
+  - first:
+      213: 908593931937875608
+    second: Scarf(R)_96
+  - first:
+      213: 5513445431538987409
+    second: Scarf(R)_97
+  - first:
+      213: 8891628633777752436
+    second: Scarf(R)_98
+  - first:
+      213: 6607709987360241640
+    second: Scarf(R)_99
+  - first:
+      213: -3832443422736084413
+    second: Scarf(R)_100
+  - first:
+      213: -9142566187581898976
+    second: Scarf(R)_101
+  - first:
+      213: -8275363192665615299
+    second: Scarf(R)_102
+  - first:
+      213: 7109195493076612280
+    second: Scarf(R)_103
+  - first:
+      213: 2053320062384060026
+    second: Scarf(R)_104
+  - first:
+      213: -2038735546367088909
+    second: Scarf(R)_105
+  - first:
+      213: 2361632277432093111
+    second: Scarf(R)_106
+  - first:
+      213: 6582467806940608691
+    second: Scarf(R)_107
+  - first:
+      213: 7415179133309784999
+    second: Scarf(R)_108
+  - first:
+      213: -984336319482927680
+    second: Scarf(R)_109
+  - first:
+      213: 2634795391395102050
+    second: Scarf(R)_110
+  - first:
+      213: 8621648868288386398
+    second: Scarf(R)_111
+  - first:
+      213: -3895114907271334467
+    second: Scarf(R)_112
+  - first:
+      213: -1690930082041233562
+    second: Scarf(R)_113
+  - first:
+      213: 7886161681352693336
+    second: Scarf(R)_114
+  - first:
+      213: 1609668141221903130
+    second: Scarf(R)_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Scarf(R)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 514
+        width: 198
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1858296744729f0800000000000000
+      internalID: -493350358118727236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 484
+        width: 218
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bb70dfee0c0e020800000000000000
+      internalID: 2369105536676772640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_2
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 488
+        width: 217
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1400375282b7447d0800000000000000
+      internalID: -2935085644781518783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_3
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 675
+        width: 16
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0660006ff6a24f20800000000000000
+      internalID: 3405467884003026442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_4
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 718
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a289e5310c06cc0e0800000000000000
+      internalID: -2248315735889766358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_5
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 697
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcb9185c3fa17620800000000000000
+      internalID: 2770187919520546035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_6
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 478
+        width: 208
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7f77122139cd830800000000000000
+      internalID: 4097311467080513514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_7
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 683
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7640116c0fd4de3f0800000000000000
+      internalID: -869953456502143897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_8
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 681
+        width: 72
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fac615a4d6106b0800000000000000
+      internalID: -5331860317868871865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_9
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 687
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30022a4b4cc355930800000000000000
+      internalID: 4131275048724078595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_10
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 679
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f026ff7b826d6a700800000000000000
+      internalID: 551363474773467663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_11
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 472
+        width: 198
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1821997ce811133d0800000000000000
+      internalID: -3228780152916209023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_12
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 467
+        width: 218
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29a2f77444698e00800000000000000
+      internalID: 1047478633573296429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_13
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 474
+        width: 209
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ade2a90ef7df1d80800000000000000
+      internalID: -8277660104000344663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_14
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 707
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e988a066bbc82db0800000000000000
+      internalID: -4816375817306600984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_15
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 709
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130b70545c24a1de0800000000000000
+      internalID: -1361702522292031439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_16
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 478
+        width: 206
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad947d57bb23f3c0800000000000000
+      internalID: -4327066750425981525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_17
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 480
+        width: 206
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02edb838409bb2a0800000000000000
+      internalID: -6720619379056319988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_18
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 486
+        width: 190
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54bc9ee47dfa7190800000000000000
+      internalID: -7963774312390020001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_19
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 673
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d873a219d8a36cc0800000000000000
+      internalID: -3718943217003824942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_20
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 683
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c42ab68eb87badd0800000000000000
+      internalID: -2473750810610490174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_21
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 640
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3ed2b25ba03cb00800000000000000
+      internalID: 847532928105571281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_22
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 651
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f1eb5740ca53210800000000000000
+      internalID: 1312144001603608335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_23
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 657
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e609bc03c4c3cb60800000000000000
+      internalID: 7765266524527986409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_24
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 622
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6d9f9155899ae00800000000000000
+      internalID: 1056543078870537961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_25
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 610
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d100a7d94c014130800000000000000
+      internalID: 3549131492634395093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_26
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 612
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b834395977e7140800000000000000
+      internalID: 4719340943835368273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_27
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 606
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00fad8c5de104270800000000000000
+      internalID: 8232614022379925518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_28
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 594
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12aab50dc47c89440800000000000000
+      internalID: 4942919723766229537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_29
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 598
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7c7362873a53a50800000000000000
+      internalID: 6500281373611771856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_30
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 594
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cfa2f858bf3b930800000000000000
+      internalID: 4157943432044280927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_31
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 596
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c151ed364ac7d50800000000000000
+      internalID: 6736439891474062388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_32
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 574
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5469cc6495a4040800000000000000
+      internalID: 4632613327318959586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_33
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 596
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b6103c7fa7ed7b0800000000000000
+      internalID: -5197581715391812843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_34
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 596
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b3eeb7c11f83410800000000000000
+      internalID: 1457179584094944157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_35
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 590
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c415e1093f6f4e0800000000000000
+      internalID: -1948101988481676259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_36
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 590
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d2ed9d0a4756510800000000000000
+      internalID: 1541766681643068718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_37
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 596
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a7acad405e6f8d0800000000000000
+      internalID: -2812809108232963525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_38
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 584
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febf93fee000fe4f0800000000000000
+      internalID: -797418544878191633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_39
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 580
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5813c14b38cf72f90800000000000000
+      internalID: -6978331454994632315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_40
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 524
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089c4c03986da5b60800000000000000
+      internalID: 7735731194679314816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_41
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 522
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1077ea85af51150800000000000000
+      internalID: 5842851350374187489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_42
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 516
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a454997993d28e1c0800000000000000
+      internalID: -4474276504412797622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_43
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 494
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665944348d321c630800000000000000
+      internalID: 3945474160301741414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afbbfc00f12401b0800000000000000
+      internalID: -5691386714195771483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 244
+        width: 216
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0969bb4cc0d507c0800000000000000
+      internalID: -4105645909415991025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_46
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 439
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf2f42641d46c890800000000000000
+      internalID: -7438172984611754054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_47
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 494
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21afe20d2a0f5a830800000000000000
+      internalID: 4081933219349330450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_48
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 492
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dedb339b9c8b2c690800000000000000
+      internalID: -7583295646003380755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_49
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 498
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc679de73ef27a5b0800000000000000
+      internalID: -5357260577601653041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_50
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 465
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcabcf0082066440800000000000000
+      internalID: 4928629591247662328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_51
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 487
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72550892f06e032c0800000000000000
+      internalID: -4453807078674246361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_52
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 492
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6988dcb916120c0800000000000000
+      internalID: -4602290022399830338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_53
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 480
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cc8e7b973646650800000000000000
+      internalID: 6225209959360547949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_54
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 480
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e8fcde167f67160800000000000000
+      internalID: 7023072668904558193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_55
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 240
+        width: 220
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d91105531916920800000000000000
+      internalID: 2981824086458604880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_56
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 486
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3066f3f94c6c2e0800000000000000
+      internalID: -2105779587506633819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_57
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 218
+        width: 227
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cb3b43033461b80800000000000000
+      internalID: -8424472178628248574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_58
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 486
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe8d522e2c72c470800000000000000
+      internalID: 8413423591468404475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_59
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 485
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6ed74a74d09be10800000000000000
+      internalID: 2213815293182863067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_60
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 192
+        width: 228
+        height: 297
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80947a67d7ca08090800000000000000
+      internalID: -8034232080367400696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_61
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 482
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a631eed75b33753e0800000000000000
+      internalID: -2065125049531231382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_62
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 484
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f436d1d092c647850800000000000000
+      internalID: 6373838296205583183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_63
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 220
+        width: 206
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc8f1c2c4fbdecf0800000000000000
+      internalID: -221310472792601349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_64
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 478
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ccfa62b0c4e41c0800000000000000
+      internalID: -4517589765428622331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_65
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 457
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3073bd0444cd640a0800000000000000
+      internalID: -6897583593567340797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_66
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 455
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03532a9dfa3bc380800000000000000
+      internalID: -8949994973581585649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_67
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 461
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c3ed5e4e2636730800000000000000
+      internalID: 3991142430029003904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_68
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 249
+        width: 179
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbe9a22bddecc600800000000000000
+      internalID: 490027984911723464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_69
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 160
+        width: 202
+        height: 307
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2398b7a6fc96170800000000000000
+      internalID: 8172291055086547647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_70
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 228
+        width: 446
+        height: 241
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65129ac2eef98d20800000000000000
+      internalID: 3281434053530752362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_71
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 449
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01105ba95d71a91c0800000000000000
+      internalID: -4496255071784992496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_72
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 427
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c48dc6ed4017b40800000000000000
+      internalID: 5436131578568264813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_73
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 441
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2211adbb2eb08760800000000000000
+      internalID: 7458170077999862316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_74
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 238
+        width: 216
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557edd50c8e483020800000000000000
+      internalID: 2321691971210307413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_75
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 401
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdf9eb23228f3550800000000000000
+      internalID: 6142771504328867320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_76
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 339
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e83989ad05572b0800000000000000
+      internalID: -5587470862890332670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_77
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 272
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c92530a1fbabd60800000000000000
+      internalID: 7906842214248127571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 246
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ce913792097e760800000000000000
+      internalID: 7487111413225876532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_79
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 244
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc2797f2067cc600800000000000000
+      internalID: 489896214592433346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_80
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 240
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86066b03147173160800000000000000
+      internalID: 7005093314155667560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_81
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 245
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42de55be409b550c0800000000000000
+      internalID: -4587557214627697372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_82
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 242
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f5cb2cbbb7a6fc0800000000000000
+      internalID: -3500849713970913424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_83
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 236
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f1607075fc2f550800000000000000
+      internalID: 6193240410274799360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_84
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 244
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bc230560faacd40800000000000000
+      internalID: 5605485127866174270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_85
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 246
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c97833c2fa10f10800000000000000
+      internalID: 2234259494530423926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_86
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 252
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169f931851367c510800000000000000
+      internalID: 1569331939175430497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_87
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 244
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9166554177d40c010800000000000000
+      internalID: 1207049873972880921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_88
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 234
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65389c532cd4c3d90800000000000000
+      internalID: -7116727814630833322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_89
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 242
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f2775a94d670ed0800000000000000
+      internalID: -2447867709376483504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_90
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 245
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4b114dc153c4650800000000000000
+      internalID: 6218403583425098983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_91
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 244
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65691ed7764846aa0800000000000000
+      internalID: -6168660009562302890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_92
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 234
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8577884d3e374020800000000000000
+      internalID: 2325896165490914702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_93
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 242
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b0b88b8215842b0800000000000000
+      internalID: -5600136901298549988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_94
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 204
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd1613a5f5fc19a0800000000000000
+      internalID: -6260858946599903777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_95
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 225
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c878ba741b6950b0800000000000000
+      internalID: -5739438514404558648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_96
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 224
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8968b3efd59fb9c00800000000000000
+      internalID: 908593931937875608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_97
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 220
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191b1639861b38c40800000000000000
+      internalID: 5513445431538987409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_98
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 0
+        width: 225
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479c30fe129656b70800000000000000
+      internalID: 8891628633777752436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_99
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 0
+        width: 212
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7786f693d43bb50800000000000000
+      internalID: 6607709987360241640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_100
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 0
+        width: 212
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342980e130d60dac0800000000000000
+      internalID: -3832443422736084413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_101
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 0
+        width: 204
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ffea5ed741f1180800000000000000
+      internalID: -9142566187581898976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_102
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 0
+        width: 186
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34d2d16501082d80800000000000000
+      internalID: -8275363192665615299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_103
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 172
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4b3a382afe8a260800000000000000
+      internalID: 7109195493076612280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_104
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 0
+        width: 273
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76b590c7bbde7c10800000000000000
+      internalID: 2053320062384060026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_105
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 0
+        width: 196
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6e3df72d4f4b3e0800000000000000
+      internalID: -2038735546367088909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_106
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 0
+        width: 172
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9cf6a3b0436c020800000000000000
+      internalID: 2361632277432093111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_107
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 126
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8b322589f995b50800000000000000
+      internalID: 6582467806940608691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_108
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 130
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a391da622208e660800000000000000
+      internalID: 7415179133309784999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_109
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 114
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c564b9255fe652f0800000000000000
+      internalID: -984336319482927680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_110
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26df0ffd27ca09420800000000000000
+      internalID: 2634795391395102050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_111
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e555a7c57ff36a770800000000000000
+      internalID: 8621648868288386398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_112
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db573c801a5c1f9c0800000000000000
+      internalID: -3895114907271334467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_113
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 71
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ff8ef9c0c9888e0800000000000000
+      internalID: -1690930082041233562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_114
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 0
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856135a3446417d60800000000000000
+      internalID: 7886161681352693336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarf(R)_115
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 0
+        width: 15
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b7bc365a0b65610800000000000000
+      internalID: 1609668141221903130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b5f21a76f8162d4cb55ee71029575fe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Scarf(R)_0: -493350358118727236
+      Scarf(R)_1: 2369105536676772640
+      Scarf(R)_10: 551363474773467663
+      Scarf(R)_100: -3832443422736084413
+      Scarf(R)_101: -9142566187581898976
+      Scarf(R)_102: -8275363192665615299
+      Scarf(R)_103: 7109195493076612280
+      Scarf(R)_104: 2053320062384060026
+      Scarf(R)_105: -2038735546367088909
+      Scarf(R)_106: 2361632277432093111
+      Scarf(R)_107: 6582467806940608691
+      Scarf(R)_108: 7415179133309784999
+      Scarf(R)_109: -984336319482927680
+      Scarf(R)_11: -3228780152916209023
+      Scarf(R)_110: 2634795391395102050
+      Scarf(R)_111: 8621648868288386398
+      Scarf(R)_112: -3895114907271334467
+      Scarf(R)_113: -1690930082041233562
+      Scarf(R)_114: 7886161681352693336
+      Scarf(R)_115: 1609668141221903130
+      Scarf(R)_12: 1047478633573296429
+      Scarf(R)_13: -8277660104000344663
+      Scarf(R)_14: -4816375817306600984
+      Scarf(R)_15: -1361702522292031439
+      Scarf(R)_16: -4327066750425981525
+      Scarf(R)_17: -6720619379056319988
+      Scarf(R)_18: -7963774312390020001
+      Scarf(R)_19: -3718943217003824942
+      Scarf(R)_2: -2935085644781518783
+      Scarf(R)_20: -2473750810610490174
+      Scarf(R)_21: 847532928105571281
+      Scarf(R)_22: 1312144001603608335
+      Scarf(R)_23: 7765266524527986409
+      Scarf(R)_24: 1056543078870537961
+      Scarf(R)_25: 3549131492634395093
+      Scarf(R)_26: 4719340943835368273
+      Scarf(R)_27: 8232614022379925518
+      Scarf(R)_28: 4942919723766229537
+      Scarf(R)_29: 6500281373611771856
+      Scarf(R)_3: 3405467884003026442
+      Scarf(R)_30: 4157943432044280927
+      Scarf(R)_31: 6736439891474062388
+      Scarf(R)_32: 4632613327318959586
+      Scarf(R)_33: -5197581715391812843
+      Scarf(R)_34: 1457179584094944157
+      Scarf(R)_35: -1948101988481676259
+      Scarf(R)_36: 1541766681643068718
+      Scarf(R)_37: -2812809108232963525
+      Scarf(R)_38: -797418544878191633
+      Scarf(R)_39: -6978331454994632315
+      Scarf(R)_4: -2248315735889766358
+      Scarf(R)_40: 7735731194679314816
+      Scarf(R)_41: 5842851350374187489
+      Scarf(R)_42: -4474276504412797622
+      Scarf(R)_43: 3945474160301741414
+      Scarf(R)_44: -5691386714195771483
+      Scarf(R)_45: -4105645909415991025
+      Scarf(R)_46: -7438172984611754054
+      Scarf(R)_47: 4081933219349330450
+      Scarf(R)_48: -7583295646003380755
+      Scarf(R)_49: -5357260577601653041
+      Scarf(R)_5: 2770187919520546035
+      Scarf(R)_50: 4928629591247662328
+      Scarf(R)_51: -4453807078674246361
+      Scarf(R)_52: -4602290022399830338
+      Scarf(R)_53: 6225209959360547949
+      Scarf(R)_54: 7023072668904558193
+      Scarf(R)_55: 2981824086458604880
+      Scarf(R)_56: -2105779587506633819
+      Scarf(R)_57: -8424472178628248574
+      Scarf(R)_58: 8413423591468404475
+      Scarf(R)_59: 2213815293182863067
+      Scarf(R)_6: 4097311467080513514
+      Scarf(R)_60: -8034232080367400696
+      Scarf(R)_61: -2065125049531231382
+      Scarf(R)_62: 6373838296205583183
+      Scarf(R)_63: -221310472792601349
+      Scarf(R)_64: -4517589765428622331
+      Scarf(R)_65: -6897583593567340797
+      Scarf(R)_66: -8949994973581585649
+      Scarf(R)_67: 3991142430029003904
+      Scarf(R)_68: 490027984911723464
+      Scarf(R)_69: 8172291055086547647
+      Scarf(R)_7: -869953456502143897
+      Scarf(R)_70: 3281434053530752362
+      Scarf(R)_71: -4496255071784992496
+      Scarf(R)_72: 5436131578568264813
+      Scarf(R)_73: 7458170077999862316
+      Scarf(R)_74: 2321691971210307413
+      Scarf(R)_75: 6142771504328867320
+      Scarf(R)_76: -5587470862890332670
+      Scarf(R)_77: 7906842214248127571
+      Scarf(R)_78: 7487111413225876532
+      Scarf(R)_79: 489896214592433346
+      Scarf(R)_8: -5331860317868871865
+      Scarf(R)_80: 7005093314155667560
+      Scarf(R)_81: -4587557214627697372
+      Scarf(R)_82: -3500849713970913424
+      Scarf(R)_83: 6193240410274799360
+      Scarf(R)_84: 5605485127866174270
+      Scarf(R)_85: 2234259494530423926
+      Scarf(R)_86: 1569331939175430497
+      Scarf(R)_87: 1207049873972880921
+      Scarf(R)_88: -7116727814630833322
+      Scarf(R)_89: -2447867709376483504
+      Scarf(R)_9: 4131275048724078595
+      Scarf(R)_90: 6218403583425098983
+      Scarf(R)_91: -6168660009562302890
+      Scarf(R)_92: 2325896165490914702
+      Scarf(R)_93: -5600136901298549988
+      Scarf(R)_94: -6260858946599903777
+      Scarf(R)_95: -5739438514404558648
+      Scarf(R)_96: 908593931937875608
+      Scarf(R)_97: 5513445431538987409
+      Scarf(R)_98: 8891628633777752436
+      Scarf(R)_99: 6607709987360241640
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

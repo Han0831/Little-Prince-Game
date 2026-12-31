@@ -1,0 +1,15 @@
+art_source: api
+route: Cindy Art / Cindy Core media image.edit
+provider: openai
+model: openai/gpt-image-2
+invocation_id: caa42807-aa7e-42f3-ab37-6ee69422b6b6
+managed_result: cindy-media://blobs/326cdafaf1da91cd525479d436210a1542aa79a39317841ecb4baa7b450938dd.png
+edit_target: cindy-media://blobs/d85866eeded3a28d4be81e59cfe8c3edabda5c5efbd1f513ed70cc4578dbce4b.png
+authorized_screenshot_reference: cindy-media://blobs/0d9c114f7cd5bd49343858d04f1371ac0892d317607d34f93335272735f1a867.png
+reference_authorization: User explicitly allowed sending project screenshots to the image model on 2026-11-12.
+requested_dimensions: 1536x768 (2:1)
+received_dimensions: 1774x887 (2:1); original received PNG preserved without raster edits
+estimateUsd: not reported by provider
+
+Prompt:
+Edit IMAGE 1, the isolated transparent sandstone foundation sprite. IMAGE 2 is a Unity game screenshot provided with permission as a STYLE, COLOR and INTEGRATION REFERENCE; do NOT output the screenshot. Output ONLY the revised isolated transparent foundation sprite. The current foundation is too orange, too sharply faceted, too coarsely slabbed, and its style does not match the surrounding ground. Match precisely the EXISTING CLIFFS on the LEFT and RIGHT of image 2 (not the new orange rock mass in the middle): smaller rounded polygonal sandstone boulders, clean brown illustrated outlines around rock faces, warm muted yellow-ochre midtones, soft brown/reddish-brown crevice shadows and pale cream sand-lit highlights. Reduce the intense orange/gold saturation and red cast. Match the polished hand-painted pixel-inspired 2D game illustration style, clean soft shading and simplified texture; no realistic brushy rock-grain. Use a varied mix of chunky medium and small stones and coherent natural cracks, roughly 12–16 medium rocks across the full width, so the stone scale harmonizes with the reference cliff walls. The top support shoulders must feel naturally eroded into the same connected bedrock, avoiding shelf-like steps and rigid stacked geometry. IMPORTANT GEOMETRY INVARIANTS: preserve image 1's EXACT wide 2:1 canvas proportions, transparent upper negative space, and the three upper support-lobe positions and maximum heights. Do NOT raise/lower/move the upper contact points, change the broad outline, create new holes, or separate the connected bottom. The lower half remains one opaque continuous rock mass, cropped at the bottom and side canvas edges. At the far left and right ends use rock shapes and warm dusty tones that can tuck invisibly under the reference cliffs without a sharp rectangular color boundary. Preserve true native alpha. No white/black/checkerboard background. No windmill, bridge, pillars from the screenshot, characters, sky, sand dunes, vegetation, text, labels, shadows outside the object, or watermark. The only output is the repainted connected foundation asset, not an edited full scene.

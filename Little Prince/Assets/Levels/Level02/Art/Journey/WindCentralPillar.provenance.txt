@@ -1,0 +1,15 @@
+art_source: api
+route: Cindy Art / Cindy Core media image.edit
+provider: openai
+model: openai/gpt-image-2
+invocation_id: 0a70ebda-fa47-4310-8b82-4587fcc94d2f
+managed_result: cindy-media://blobs/6f424008136b18dcbf689a491d97cde86417eb8d92ebd2e1d674342e79ad51c2.png
+authorized_scene_reference: cindy-media://blobs/fcb99e367993f2bfb08bce70aff38a2b8edde5bfdc46992f576a4c0aa22fc46c.png
+foundation_style_reference: cindy-media://blobs/326cdafaf1da91cd525479d436210a1542aa79a39317841ecb4baa7b450938dd.png
+requested_dimensions: 768x1536
+received_dimensions: 918x1713; original received PNG preserved
+native_fitting: Original generated silhouette preserved; opaque bounds uniformly scaled to the original 3-unit pillar width and anchored at the existing top height. Original collider retained. Lower quarter of the mesh extends beneath the foundation alpha silhouette with 0.75-unit burial; opacity fades only 0.08 to 0.55 units below the contact contour, inside the rock.
+estimateUsd: not reported by provider
+
+Prompt:
+Create ONE new isolated 2D sandstone stepping pillar sprite to replace the tall narrow central stone immediately to the RIGHT of the hanging cloth bridge in IMAGE 1. IMAGE 1 is the authorized game screenshot for composition and gameplay context; IMAGE 2 is the new connected bedrock asset and is the PRIMARY style/color reference. Output ONLY the NEW PILLAR, not the screenshot, not the entire foundation. The pillar must be approximately 3 units wide and 5.6 units tall: a tall vertical natural sandstone column, portrait about 1:2 overall proportions. Its top is a nearly flat, clearly walkable landing ledge spanning essentially the full 3-unit width, with gently chipped corners; do not make a pointed peak or stepped top. The body consists of coherent medium-sized rounded polygonal sandstone boulders fused into a single standing rock column, with natural irregular cracks and slight erosion; avoid a rectangular stack of bricks and avoid the old elongated slab-like diamond facets. Match IMAGE 2 exactly in warm muted yellow-ochre midtones, soft brown crevice shadows, pale sandy highlights, clean brown illustrated outlines, and soft polished hand-painted pixel-inspired game shading. No shiny orange saturation or photorealistic grain. Keep the body close to straight vertical with only slight taper, maximum width no more than about 5% wider than the top. The lower end should widen only very slightly and feel rooted into the connected bedrock; the last 5% of height can sink into that bedrock without a separate pedestal or pile of loose rocks. The entire solid pillar is visible, centered, using at least 90% of the canvas width and 94% of its height with minimal transparent padding; keep the top and bottom ends extremely close to the top and bottom canvas edges. True transparent background and no background shadow. Strict orthographic front-side view, no perspective side walls, no isometric projection. No windmill, bridge, characters, sky, vegetation, ground plane, foundation mass, surrounding stones, text, labels or watermark. Only one cohesive pillar asset; native alpha transparency.

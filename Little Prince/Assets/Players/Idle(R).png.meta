@@ -1,0 +1,1068 @@
+fileFormatVersion: 2
+guid: 43969b853ae6d8f41940b1d631d30833
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4257828470266745602
+    second: Idle(R)_0
+  - first:
+      213: -9093896201818004892
+    second: Idle(R)_1
+  - first:
+      213: -2991058877177767721
+    second: Idle(R)_2
+  - first:
+      213: -7300806099668792103
+    second: Idle(R)_3
+  - first:
+      213: 4639717584614393504
+    second: Idle(R)_4
+  - first:
+      213: -5045145532028672663
+    second: Idle(R)_5
+  - first:
+      213: -7488917261778835126
+    second: Idle(R)_6
+  - first:
+      213: -8596857758020281275
+    second: Idle(R)_7
+  - first:
+      213: -3850299956239430251
+    second: Idle(R)_8
+  - first:
+      213: -4299908796634571510
+    second: Idle(R)_9
+  - first:
+      213: -2360891628664764481
+    second: Idle(R)_10
+  - first:
+      213: 311607988718903382
+    second: Idle(R)_11
+  - first:
+      213: 8410284425298294643
+    second: Idle(R)_12
+  - first:
+      213: -5720773650415156928
+    second: Idle(R)_13
+  - first:
+      213: -2896727676723565197
+    second: Idle(R)_14
+  - first:
+      213: -2955214145473556260
+    second: Idle(R)_15
+  - first:
+      213: -2535606027339147858
+    second: Idle(R)_16
+  - first:
+      213: 6483531282435370115
+    second: Idle(R)_17
+  - first:
+      213: -6826208001354129737
+    second: Idle(R)_18
+  - first:
+      213: -2249063190318290341
+    second: Idle(R)_19
+  - first:
+      213: 31127113245689850
+    second: Idle(R)_20
+  - first:
+      213: -8087098500332365984
+    second: Idle(R)_21
+  - first:
+      213: 1131955537230551645
+    second: Idle(R)_22
+  - first:
+      213: 8190663385680551565
+    second: Idle(R)_23
+  - first:
+      213: 1517358891231168303
+    second: Idle(R)_24
+  - first:
+      213: 1616381131568451733
+    second: Idle(R)_25
+  - first:
+      213: 3376995502203860699
+    second: Idle(R)_26
+  - first:
+      213: -5788986305903123401
+    second: Idle(R)_27
+  - first:
+      213: 6263673646096794655
+    second: Idle(R)_28
+  - first:
+      213: -7473470918179469309
+    second: Idle(R)_29
+  - first:
+      213: -2943675284078436707
+    second: Idle(R)_30
+  - first:
+      213: -7158363975854969372
+    second: Idle(R)_31
+  - first:
+      213: 2667600249991670208
+    second: Idle(R)_32
+  - first:
+      213: 9205031915741173009
+    second: Idle(R)_33
+  - first:
+      213: 2697687545948217709
+    second: Idle(R)_34
+  - first:
+      213: 6601604206522878448
+    second: Idle(R)_35
+  - first:
+      213: -7281539897031404712
+    second: Idle(R)_36
+  - first:
+      213: -1396174433144725725
+    second: Idle(R)_37
+  - first:
+      213: -6369362769020933619
+    second: Idle(R)_38
+  - first:
+      213: -2370471734607367043
+    second: Idle(R)_39
+  - first:
+      213: -1780025942596695789
+    second: Idle(R)_40
+  - first:
+      213: -316970482612246138
+    second: Idle(R)_41
+  - first:
+      213: -9125056780387429785
+    second: Idle(R)_42
+  - first:
+      213: -288671437982890940
+    second: Idle(R)_43
+  - first:
+      213: -1092787483046719216
+    second: Idle(R)_44
+  - first:
+      213: -7129202559468677029
+    second: Idle(R)_45
+  - first:
+      213: -3816353188105510401
+    second: Idle(R)_46
+  - first:
+      213: -8641766001200047783
+    second: Idle(R)_47
+  - first:
+      213: 2229147672520786681
+    second: Idle(R)_48
+  - first:
+      213: 7616357472640333576
+    second: Idle(R)_49
+  - first:
+      213: 6803937000000990797
+    second: Idle(R)_50
+  - first:
+      213: 4536508861061192775
+    second: Idle(R)_51
+  - first:
+      213: -8259442447071955608
+    second: Idle(R)_52
+  - first:
+      213: 3159901734818014641
+    second: Idle(R)_53
+  - first:
+      213: 6245199063351166154
+    second: Idle(R)_54
+  - first:
+      213: -4353301926257058219
+    second: Idle(R)_55
+  - first:
+      213: -6206488304098615710
+    second: Idle(R)_56
+  - first:
+      213: -7624418270438152877
+    second: Idle(R)_57
+  - first:
+      213: -7817563725887024907
+    second: Idle(R)_58
+  - first:
+      213: 7358198450380437222
+    second: Idle(R)_59
+  - first:
+      213: 8671646085120506654
+    second: Idle(R)_60
+  - first:
+      213: -2327216971439972610
+    second: Idle(R)_61
+  - first:
+      213: -4321292475799459283
+    second: Idle(R)_62
+  - first:
+      213: -3221615717330669089
+    second: Idle(R)_63
+  - first:
+      213: -5271523311196542589
+    second: Idle(R)_64
+  - first:
+      213: 8584360079030086496
+    second: Idle(R)_65
+  - first:
+      213: 9151121986535775889
+    second: Idle(R)_66
+  - first:
+      213: 8256820975485739036
+    second: Idle(R)_67
+  - first:
+      213: -9143120562361894805
+    second: Idle(R)_68
+  - first:
+      213: 8994234016027102498
+    second: Idle(R)_69
+  - first:
+      213: -8530633531565904346
+    second: Idle(R)_70
+  - first:
+      213: -7416534503071007868
+    second: Idle(R)_71
+  - first:
+      213: -1584445217833144599
+    second: Idle(R)_72
+  - first:
+      213: -6772221882741970429
+    second: Idle(R)_73
+  - first:
+      213: 270757649227841755
+    second: Idle(R)_74
+  - first:
+      213: 3376523206220436058
+    second: Idle(R)_75
+  - first:
+      213: 4336388785529340695
+    second: Idle(R)_76
+  - first:
+      213: -800132870939769054
+    second: Idle(R)_77
+  - first:
+      213: 4252050659551616969
+    second: Idle(R)_78
+  - first:
+      213: 9055732632897303756
+    second: Idle(R)_79
+  - first:
+      213: 8078893782337272163
+    second: Idle(R)_80
+  - first:
+      213: -5363148232014110849
+    second: Idle(R)_81
+  - first:
+      213: 1614261790033507296
+    second: Idle(R)_82
+  - first:
+      213: 1840362078367480169
+    second: Idle(R)_83
+  - first:
+      213: 4996312558226592288
+    second: Idle(R)_84
+  - first:
+      213: -6210377987756684708
+    second: Idle(R)_85
+  - first:
+      213: -7421521339765271446
+    second: Idle(R)_86
+  - first:
+      213: 1722023495997422896
+    second: Idle(R)_87
+  - first:
+      213: 6845555729115497196
+    second: Idle(R)_88
+  - first:
+      213: -5799746669145905012
+    second: Idle(R)_89
+  - first:
+      213: -8766541764879879308
+    second: Idle(R)_90
+  - first:
+      213: -2053343197807275724
+    second: Idle(R)_91
+  - first:
+      213: -6389210906732055639
+    second: Idle(R)_92
+  - first:
+      213: 1421934775271730178
+    second: Idle(R)_93
+  - first:
+      213: 2254117745363967999
+    second: Idle(R)_94
+  - first:
+      213: 3141494999685598216
+    second: Idle(R)_95
+  - first:
+      213: 1750127064976648143
+    second: Idle(R)_96
+  - first:
+      213: 7075818319037416152
+    second: Idle(R)_97
+  - first:
+      213: 1598966617447117168
+    second: Idle(R)_98
+  - first:
+      213: -4957688781515655617
+    second: Idle(R)_99
+  - first:
+      213: -9214293189417489786
+    second: Idle(R)_100
+  - first:
+      213: -5545629588777926461
+    second: Idle(R)_101
+  - first:
+      213: -1944660528491543968
+    second: Idle(R)_102
+  - first:
+      213: 6232741687801152311
+    second: Idle(R)_103
+  - first:
+      213: 4913884810784000873
+    second: Idle(R)_104
+  - first:
+      213: 1943033783879066072
+    second: Idle(R)_105
+  - first:
+      213: 4331000147273067572
+    second: Idle(R)_106
+  - first:
+      213: 93813150502926411
+    second: Idle(R)_107
+  - first:
+      213: -4335976085360344279
+    second: Idle(R)_108
+  - first:
+      213: 5502903614072023060
+    second: Idle(R)_109
+  - first:
+      213: -1731142599005568724
+    second: Idle(R)_110
+  - first:
+      213: 4241137146202500801
+    second: Idle(R)_111
+  - first:
+      213: -2110206441646809457
+    second: Idle(R)_112
+  - first:
+      213: -5715842732359028023
+    second: Idle(R)_113
+  - first:
+      213: -8785255989304515260
+    second: Idle(R)_114
+  - first:
+      213: 7012752826841289995
+    second: Idle(R)_115
+  - first:
+      213: 5377106401711312705
+    second: Idle(R)_116
+  - first:
+      213: 6232723776888431958
+    second: Idle(R)_117
+  - first:
+      213: -8004906421201441083
+    second: Idle(R)_118
+  - first:
+      213: -9034669218630042343
+    second: Idle(R)_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle(R)_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 809
+        width: 256
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2035bcc4f68d61b30800000000000000
+      internalID: 4257828470266745602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 823
+        width: 256
+        height: 201
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4622d52069dfbc180800000000000000
+      internalID: -9093896201818004892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_2
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 821
+        width: 256
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d85a8b6ccf9d76d0800000000000000
+      internalID: -2991058877177767721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_3
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 829
+        width: 256
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc8c3f98835eaa90800000000000000
+      internalID: -7300806099668792103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_4
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 620
+        width: 256
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a603199f86936040800000000000000
+      internalID: 4639717584614393504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_5
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 804
+        width: 256
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96528437eda0cf9b0800000000000000
+      internalID: -5045145532028672663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 619
+        width: 256
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49a16bad65021890800000000000000
+      internalID: -7488917261778835126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 619
+        width: 256
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cd3acca63d1b880800000000000000
+      internalID: -8596857758020281275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_8
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 621
+        width: 256
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d85ade69cf09ac0800000000000000
+      internalID: -3850299956239430251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_9
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 612
+        width: 256
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dd40a3bb7a354c0800000000000000
+      internalID: -4299908796634571510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_11
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 446
+        width: 256
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650a3c490dd035400800000000000000
+      internalID: 311607988718903382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 441
+        width: 256
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377b7ed002557b470800000000000000
+      internalID: 8410284425298294643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 449
+        width: 256
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0410796ccaabb90b0800000000000000
+      internalID: -5720773650415156928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_14
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 441
+        width: 256
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d69d98681ccc7d0800000000000000
+      internalID: -2896727676723565197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_15
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 434
+        width: 256
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0d6df5468fcf6d0800000000000000
+      internalID: -2955214145473556260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_16
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 242
+        width: 256
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea55c1a90c7bfccd0800000000000000
+      internalID: -2535606027339147858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_17
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 230
+        width: 256
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c61b3a9512af950800000000000000
+      internalID: 6483531282435370115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_18
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 259
+        width: 256
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be9b545dff6441a0800000000000000
+      internalID: -6826208001354129737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_19
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 66
+        width: 256
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5aeba7c1f8b9c0e0800000000000000
+      internalID: -2249063190318290341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_20
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 247
+        width: 256
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af784efc1f59e6000800000000000000
+      internalID: 31127113245689850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_21
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 58
+        width: 256
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0675810e2cad4cf80800000000000000
+      internalID: -8087098500332365984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_22
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 36
+        width: 272
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ad922509385bf00800000000000000
+      internalID: 1131955537230551645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_23
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 58
+        width: 256
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e994a04f41ba170800000000000000
+      internalID: 8190663385680551565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_24
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 60
+        width: 260
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29ea24956a7fe3e4da24fbb6ebe6af77
+      internalID: 1517358891231168303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Idle(R)_25
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 267
+        width: 259
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c64db0dfd4c76c842bc0807d81360abc
+      internalID: 1616381131568451733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cdede4ca6de2b3e4ea3648fec6e26bc6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Idle(R)_0: 4257828470266745602
+      Idle(R)_1: -9093896201818004892
+      Idle(R)_10: -2360891628664764481
+      Idle(R)_11: 311607988718903382
+      Idle(R)_12: 8410284425298294643
+      Idle(R)_13: -5720773650415156928
+      Idle(R)_14: -2896727676723565197
+      Idle(R)_15: -2955214145473556260
+      Idle(R)_16: -2535606027339147858
+      Idle(R)_17: 6483531282435370115
+      Idle(R)_18: -6826208001354129737
+      Idle(R)_19: -2249063190318290341
+      Idle(R)_2: -2991058877177767721
+      Idle(R)_20: 31127113245689850
+      Idle(R)_21: -8087098500332365984
+      Idle(R)_22: 1131955537230551645
+      Idle(R)_23: 8190663385680551565
+      Idle(R)_24: 1517358891231168303
+      Idle(R)_25: 1616381131568451733
+      Idle(R)_3: -7300806099668792103
+      Idle(R)_4: 4639717584614393504
+      Idle(R)_5: -5045145532028672663
+      Idle(R)_6: -7488917261778835126
+      Idle(R)_7: -8596857758020281275
+      Idle(R)_8: -3850299956239430251
+      Idle(R)_9: -4299908796634571510
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

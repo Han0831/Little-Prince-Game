@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73b6d3bb7d72f4d16b2dd576f6ecb81e, type: 3}
+  m_Name: Level01UI
+  m_EditorClassIdentifier: Assembly-CSharp::LittlePrince.UI.LevelUIConfig
+  levelTitle: "Chapter I \xB7 The Rose Planet"
+  chapterNumber: Chapter I
+  chapterName: The Rose Planet
+  prince:
+    displayName: Prince
+    portrait: {fileID: -1884987518, guid: 2a66bee1b821e5b47bcde4be020ee182, type: 3}
+    accent: {r: 0.95, g: 0.76, b: 0.31, a: 1}
+    controls:
+    - action: Move
+      label: to move
+    - action: Jump
+      label: to jump, hold to glide
+    - action: Interact
+      label: to interact
+  fox:
+    displayName: Fox
+    portrait: {fileID: 4257828470266745602, guid: 43969b853ae6d8f41940b1d631d30833, type: 3}
+    accent: {r: 0.94, g: 0.54, b: 0.24, a: 1}
+    controls:
+    - action: Move
+      label: to move
+    - action: Jump
+      label: to jump, 2x to double jump
+    - action: Special 1
+      label: to interact
+  sectionHints:
+  - 
+  - 
+  - 
+  - 
+  - 
+  waiting: Waiting for both travellers...
+  welcome: Two travellers, one journey. Neither can finish it alone.
+  checkpointSaved: Checkpoint saved!
+  returned: Back at the checkpoint
+  regroup: Backspace to return to the last checkpoint
+  ending: The rose was waiting for them.
+  credits: "Music: Childhood, Moonlight, Amberlight \u2014 Scott Buckley\nCC BY 4.0
+    \xB7 www.scottbuckley.com.au\ncreativecommons.org/licenses/by/4.0/ \xB7 Playback
+    fades applied"
+  sharedNotes:
+  - Esc to pause
+  - Both players must reach a checkpoint to save.
+  introFooter: "Start walking when you're both ready  \xB7  Press Enter to close"
+  mainMenuScene: MainMenu

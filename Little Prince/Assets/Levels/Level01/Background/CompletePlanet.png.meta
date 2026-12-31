@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 185f184f743064d4c8324521a969009f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 294218456515454819
+    second: CompletePlanet_0
+  - first:
+      213: 9172129751752575645
+    second: CompletePlanet_1
+  - first:
+      213: -3685000882063069568
+    second: CompletePlanet_2
+  - first:
+      213: -8975728490787278825
+    second: CompletePlanet_3
+  - first:
+      213: 5821696046008907948
+    second: CompletePlanet_4
+  - first:
+      213: -1679761732448030127
+    second: CompletePlanet_5
+  - first:
+      213: -1372172239629239363
+    second: CompletePlanet_6
+  - first:
+      213: 1044926351797103654
+    second: CompletePlanet_7
+  - first:
+      213: 7220884520682838354
+    second: CompletePlanet_8
+  - first:
+      213: -1677997706692533326
+    second: CompletePlanet_9
+  - first:
+      213: 6145912576716743709
+    second: CompletePlanet_10
+  - first:
+      213: -7218633899804105276
+    second: CompletePlanet_11
+  - first:
+      213: 9151764879876661199
+    second: CompletePlanet_12
+  - first:
+      213: -503589888014417894
+    second: CompletePlanet_13
+  - first:
+      213: 4609131914027236740
+    second: CompletePlanet_14
+  - first:
+      213: -5584410576990492963
+    second: CompletePlanet_15
+  - first:
+      213: -55563607906437679
+    second: CompletePlanet_16
+  - first:
+      213: -8067928192147683677
+    second: CompletePlanet_17
+  - first:
+      213: 6043326866021257621
+    second: CompletePlanet_18
+  - first:
+      213: 7805869435159381934
+    second: CompletePlanet_19
+  - first:
+      213: 260180447555735452
+    second: CompletePlanet_20
+  - first:
+      213: -3731961184375344696
+    second: CompletePlanet_21
+  - first:
+      213: 3304325951625638261
+    second: CompletePlanet_22
+  - first:
+      213: -2121771958235584279
+    second: CompletePlanet_23
+  - first:
+      213: -599152400877968819
+    second: CompletePlanet_24
+  - first:
+      213: 308516316055455174
+    second: CompletePlanet_25
+  - first:
+      213: 7206076160137821719
+    second: CompletePlanet_26
+  - first:
+      213: -6991918596413167091
+    second: CompletePlanet_27
+  - first:
+      213: -5545299139539280759
+    second: CompletePlanet_28
+  - first:
+      213: -5722730607420258872
+    second: CompletePlanet_29
+  - first:
+      213: -7836442806665651277
+    second: CompletePlanet_30
+  - first:
+      213: -8332335249521813485
+    second: CompletePlanet_31
+  - first:
+      213: -293670697921757596
+    second: CompletePlanet_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.4968102, y: 0.43779904}
+  spritePixelsToUnits: 42
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CompletePlanet_0
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1173
+        width: 70
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367a7fa9026451400800000000000000
+      internalID: 294218456515454819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_1
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1139
+        width: 34
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a0107c963f94f70800000000000000
+      internalID: 9172129751752575645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 11
+        width: 1133
+        height: 1145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e21a3c83f3cdcc0800000000000000
+      internalID: -3685000882063069568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_3
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1126
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710754a3e7ecf6380800000000000000
+      internalID: -8975728490787278825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_4
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1100
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca838ac85b1dac050800000000000000
+      internalID: 5821696046008907948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_5
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 843
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152f326aa9940b8e0800000000000000
+      internalID: -1679761732448030127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 835
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb3f3e3e9015fce0800000000000000
+      internalID: -1372172239629239363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_7
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 821
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62caf4f0bf2508e00800000000000000
+      internalID: 1044926351797103654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_8
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 811
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259da63b63cb53460800000000000000
+      internalID: 7220884520682838354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_9
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 793
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3eba6e9fd86b8e0800000000000000
+      internalID: -1677997706692533326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_10
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 755
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14aec31deaaa4550800000000000000
+      internalID: 6145912576716743709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_11
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 726
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5659ec6b242db90800000000000000
+      internalID: -7218633899804105276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_12
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 680
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf91fc8ba9910f70800000000000000
+      internalID: 9151764879876661199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 614
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a100c6c3aa3e209f0800000000000000
+      internalID: -503589888014417894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_14
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 473
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d728a3e0de6ff30800000000000000
+      internalID: 4609131914027236740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_15
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 433
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd62c8eea203082b0800000000000000
+      internalID: -5584410576990492963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_16
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 411
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d53c4861399a3ff0800000000000000
+      internalID: -55563607906437679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 371
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a68da11e06f80090800000000000000
+      internalID: -8067928192147683677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_18
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 369
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59195c604c53ed350800000000000000
+      internalID: 6043326866021257621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_19
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 373
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea701cdd4e4045c60800000000000000
+      internalID: 7805869435159381934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_20
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 369
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fcf021db85c9300800000000000000
+      internalID: 260180447555735452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_21
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 337
+        width: 38
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1f2c95319653cc0800000000000000
+      internalID: -3731961184375344696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_22
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 340
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57130c822f25bdd20800000000000000
+      internalID: 3304325951625638261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_23
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 320
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8abf645a3fd82e0800000000000000
+      internalID: -2121771958235584279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_24
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 304
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42a85bd0126fa7f0800000000000000
+      internalID: -599152400877968819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_25
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 319
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5c5e174f1184400800000000000000
+      internalID: 308516316055455174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_26
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 321
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71efc659610210460800000000000000
+      internalID: 7206076160137821719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_27
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 89
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a6852d417b7fe90800000000000000
+      internalID: -6991918596413167091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_28
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 85
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c5b7610d32b03b0800000000000000
+      internalID: -5545299139539280759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_29
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 75
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5c57735d6c490b0800000000000000
+      internalID: -5722730607420258872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_30
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 57
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb570e59cc5f3390800000000000000
+      internalID: -7836442806665651277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_31
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 65
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31859c6bc399d5c80800000000000000
+      internalID: -8332335249521813485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CompletePlanet_32
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ebe616e0cacebf0800000000000000
+      internalID: -293670697921757596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CompletePlanet_0: 294218456515454819
+      CompletePlanet_1: 9172129751752575645
+      CompletePlanet_10: 6145912576716743709
+      CompletePlanet_11: -7218633899804105276
+      CompletePlanet_12: 9151764879876661199
+      CompletePlanet_13: -503589888014417894
+      CompletePlanet_14: 4609131914027236740
+      CompletePlanet_15: -5584410576990492963
+      CompletePlanet_16: -55563607906437679
+      CompletePlanet_17: -8067928192147683677
+      CompletePlanet_18: 6043326866021257621
+      CompletePlanet_19: 7805869435159381934
+      CompletePlanet_2: -3685000882063069568
+      CompletePlanet_20: 260180447555735452
+      CompletePlanet_21: -3731961184375344696
+      CompletePlanet_22: 3304325951625638261
+      CompletePlanet_23: -2121771958235584279
+      CompletePlanet_24: -599152400877968819
+      CompletePlanet_25: 308516316055455174
+      CompletePlanet_26: 7206076160137821719
+      CompletePlanet_27: -6991918596413167091
+      CompletePlanet_28: -5545299139539280759
+      CompletePlanet_29: -5722730607420258872
+      CompletePlanet_3: -8975728490787278825
+      CompletePlanet_30: -7836442806665651277
+      CompletePlanet_31: -8332335249521813485
+      CompletePlanet_32: -293670697921757596
+      CompletePlanet_4: 5821696046008907948
+      CompletePlanet_5: -1679761732448030127
+      CompletePlanet_6: -1372172239629239363
+      CompletePlanet_7: 1044926351797103654
+      CompletePlanet_8: 7220884520682838354
+      CompletePlanet_9: -1677997706692533326
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

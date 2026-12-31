@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: d937927abd52f4abd8fef53530ddd58d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3747480452993254917
+    second: WindConnectedBedrock_0
+  - first:
+      213: 833534644010936462
+    second: WindConnectedBedrock_1
+  - first:
+      213: -7813119576645204498
+    second: WindConnectedBedrock_2
+  - first:
+      213: 5874278708835009723
+    second: WindConnectedBedrock_3
+  - first:
+      213: -731685627323748042
+    second: WindConnectedBedrock_4
+  - first:
+      213: 7429268529427772585
+    second: WindConnectedBedrock_5
+  - first:
+      213: -1980568308634962115
+    second: WindConnectedBedrock_6
+  - first:
+      213: -1749913505836808229
+    second: WindConnectedBedrock_7
+  - first:
+      213: -8936690457488144006
+    second: WindConnectedBedrock_8
+  - first:
+      213: 2527185742129445773
+    second: WindConnectedBedrock_9
+  - first:
+      213: -1024850256478136179
+    second: WindConnectedBedrock_10
+  - first:
+      213: 8091180186354375646
+    second: WindConnectedBedrock_11
+  - first:
+      213: -4764853372959451211
+    second: WindConnectedBedrock_12
+  - first:
+      213: -802690878048457163
+    second: WindConnectedBedrock_13
+  - first:
+      213: 6587276061937803351
+    second: WindConnectedBedrock_14
+  - first:
+      213: 1523320538922000337
+    second: WindConnectedBedrock_15
+  - first:
+      213: -3158455605492790703
+    second: WindConnectedBedrock_16
+  - first:
+      213: -725856799546010703
+    second: WindConnectedBedrock_17
+  - first:
+      213: 953447331949871932
+    second: WindConnectedBedrock_18
+  - first:
+      213: -2351515091241878055
+    second: WindConnectedBedrock_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WindConnectedBedrock_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1774
+        height: 879
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9fd9c02664efbc0800000000000000
+      internalID: -3747480452993254917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_1
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 874
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88e04ca75f419b00800000000000000
+      internalID: 833534644010936462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_2
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 821
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee589660429329390800000000000000
+      internalID: -7813119576645204498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_3
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 827
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb440c7cc51a58150800000000000000
+      internalID: 5874278708835009723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_4
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 827
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631fb107cc788d5f0800000000000000
+      internalID: -731685627323748042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_5
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 807
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4f7859d501a1760800000000000000
+      internalID: 7429268529427772585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_6
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 773
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37ba66ed9b9384e0800000000000000
+      internalID: -1980568308634962115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_7
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 775
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd740f810fe07b7e0800000000000000
+      internalID: -1749913505836808229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_8
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 783
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79cbc5a06f7af380800000000000000
+      internalID: -8936690457488144006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_9
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 779
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bbe09fa0e521320800000000000000
+      internalID: 2527185742129445773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_10
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 780
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8817a22f1007c1f0800000000000000
+      internalID: -1024850256478136179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_11
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 776
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbd455b285a94070800000000000000
+      internalID: 8091180186354375646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_12
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 773
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b71ee14a17dfddb0800000000000000
+      internalID: -4764853372959451211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_13
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 773
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ea97536e44cd4f0800000000000000
+      internalID: -802690878048457163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_14
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 757
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750ac3d6da4ba6b50800000000000000
+      internalID: 6587276061937803351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_15
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 756
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df908195fbe32510800000000000000
+      internalID: 1523320538922000337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_16
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 755
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ac2cb6c59ea24d0800000000000000
+      internalID: -3158455605492790703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_17
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 761
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b31249261d3de5f0800000000000000
+      internalID: -725856799546010703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_18
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 747
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c338aecfb435b3d00800000000000000
+      internalID: 953447331949871932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindConnectedBedrock_19
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 759
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddbe8ebb7dbd5fd0800000000000000
+      internalID: -2351515091241878055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WindConnectedBedrock_0: -3747480452993254917
+      WindConnectedBedrock_1: 833534644010936462
+      WindConnectedBedrock_10: -1024850256478136179
+      WindConnectedBedrock_11: 8091180186354375646
+      WindConnectedBedrock_12: -4764853372959451211
+      WindConnectedBedrock_13: -802690878048457163
+      WindConnectedBedrock_14: 6587276061937803351
+      WindConnectedBedrock_15: 1523320538922000337
+      WindConnectedBedrock_16: -3158455605492790703
+      WindConnectedBedrock_17: -725856799546010703
+      WindConnectedBedrock_18: 953447331949871932
+      WindConnectedBedrock_19: -2351515091241878055
+      WindConnectedBedrock_2: -7813119576645204498
+      WindConnectedBedrock_3: 5874278708835009723
+      WindConnectedBedrock_4: -731685627323748042
+      WindConnectedBedrock_5: 7429268529427772585
+      WindConnectedBedrock_6: -1980568308634962115
+      WindConnectedBedrock_7: -1749913505836808229
+      WindConnectedBedrock_8: -8936690457488144006
+      WindConnectedBedrock_9: 2527185742129445773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,948 @@
+fileFormatVersion: 2
+guid: 0bfdaa4a085da7b41947e39acc69bbfe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4108476106904666922
+    second: BiteR_0
+  - first:
+      213: -8684595708678565403
+    second: BiteR_1
+  - first:
+      213: -4963147241112752048
+    second: BiteR_2
+  - first:
+      213: 4807762818532531199
+    second: BiteR_3
+  - first:
+      213: 3586054081881414152
+    second: BiteR_4
+  - first:
+      213: -8481428922111252391
+    second: BiteR_5
+  - first:
+      213: 2433605389433165631
+    second: BiteR_6
+  - first:
+      213: -1809315348227397707
+    second: BiteR_7
+  - first:
+      213: -8368985657833810483
+    second: BiteR_8
+  - first:
+      213: -1961848372687345114
+    second: BiteR_9
+  - first:
+      213: 6202500404133557743
+    second: BiteR_10
+  - first:
+      213: -3511810166212761536
+    second: BiteR_11
+  - first:
+      213: -2152264347574943828
+    second: BiteR_12
+  - first:
+      213: 7697670999862715990
+    second: BiteR_13
+  - first:
+      213: -7801893847993420641
+    second: BiteR_14
+  - first:
+      213: 7839596716779678587
+    second: BiteR_15
+  - first:
+      213: 7267630218737656878
+    second: BiteR_16
+  - first:
+      213: -6334788757337492436
+    second: BiteR_17
+  - first:
+      213: 3046481634089988119
+    second: BiteR_18
+  - first:
+      213: -947793568182261404
+    second: BiteR_19
+  - first:
+      213: -6357517458516048673
+    second: BiteR_20
+  - first:
+      213: -1251454205617482332
+    second: BiteR_21
+  - first:
+      213: 17546346207165972
+    second: BiteR_22
+  - first:
+      213: -4166556270376068914
+    second: BiteR_23
+  - first:
+      213: 5093175225169892310
+    second: BiteR_24
+  - first:
+      213: 4162359940482332020
+    second: BiteR_25
+  - first:
+      213: 7284294354917719338
+    second: BiteR_26
+  - first:
+      213: 6336869492560989235
+    second: BiteR_27
+  - first:
+      213: -3587808466820745438
+    second: BiteR_28
+  - first:
+      213: -6338260024769863982
+    second: BiteR_29
+  - first:
+      213: 7564792737424202307
+    second: BiteR_30
+  - first:
+      213: 2680254320092907067
+    second: BiteR_31
+  - first:
+      213: 5241425044859387186
+    second: BiteR_32
+  - first:
+      213: -3742683568003988261
+    second: BiteR_33
+  - first:
+      213: -7062381613015523847
+    second: BiteR_34
+  - first:
+      213: 1959226185449296016
+    second: BiteR_35
+  - first:
+      213: -1323517439479737695
+    second: BiteR_36
+  - first:
+      213: -8663554176363270723
+    second: BiteR_37
+  - first:
+      213: -4681418970488492517
+    second: BiteR_38
+  - first:
+      213: -5462847577899331537
+    second: BiteR_39
+  - first:
+      213: 7344130877453964619
+    second: BiteR_40
+  - first:
+      213: 7676071814629005615
+    second: BiteR_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BiteR_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1075
+        width: 256
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc74c79fb2cbf6c0800000000000000
+      internalID: -4108476106904666922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1073
+        width: 256
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e11556473e1a7780800000000000000
+      internalID: -8684595708678565403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_2
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050b38d41eb5f1bb0800000000000000
+      internalID: -4963147241112752048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1073
+        width: 235
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb56f29fca98b240800000000000000
+      internalID: 4807762818532531199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_4
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1022
+        width: 242
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a91ef003934c130800000000000000
+      internalID: 3586054081881414152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_5
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 1022
+        width: 284
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958a5d5f459eb4a80800000000000000
+      internalID: -8481428922111252391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37d3a83537e5c120800000000000000
+      internalID: 2433605389433165631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 808
+        width: 245
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b76e36e64504e6e0800000000000000
+      internalID: -1809315348227397707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_8
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 768
+        width: 267
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc51a7e82e36bdb80800000000000000
+      internalID: -8368985657833810483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_9
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 768
+        width: 244
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62aeac2ac4d16c4e0800000000000000
+      internalID: -1961848372687345114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_10
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 768
+        width: 275
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5f89b5145b31650800000000000000
+      internalID: 6202500404133557743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_11
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048684c924b834fc0800000000000000
+      internalID: -3511810166212761536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafbe04aafe9122e0800000000000000
+      internalID: -2152264347574943828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656a4a88dfe93da60800000000000000
+      internalID: 7697670999862715990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94fb07a1ea1ab390800000000000000
+      internalID: -7801893847993420641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 241
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ba8fd8da7dbcc60800000000000000
+      internalID: 7839596716779678587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_16
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 512
+        width: 272
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24a0caad2fcbd460800000000000000
+      internalID: 7267630218737656878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_17
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24b2c7303f4618a0800000000000000
+      internalID: -6334788757337492436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7107faeb7e6474a20800000000000000
+      internalID: 3046481634089988119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469a81875c2c8d2f0800000000000000
+      internalID: -947793568182261404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd48ec71e8f85c7a0800000000000000
+      internalID: -6357517458516048673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_21
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5508dc701f1aee0800000000000000
+      internalID: -1251454205617482332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_22
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 230
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41eb8c41f465e3000800000000000000
+      internalID: 17546346207165972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_23
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 256
+        width: 283
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8de8fb52b6d26c0800000000000000
+      internalID: -4166556270376068914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3521be1e79ea640800000000000000
+      internalID: 5093175225169892310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_25
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475f3cf005ca3c930800000000000000
+      internalID: 4162359940482332020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_26
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2df0483f13071560800000000000000
+      internalID: 7284294354917719338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_27
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c8b14ba3511f750800000000000000
+      internalID: 6336869492560989235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_28
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 229
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227b20d553b853ec0800000000000000
+      internalID: -3587808466820745438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BiteR_29
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 0
+        width: 283
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de9889c61af908a0800000000000000
+      internalID: -6338260024769863982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 761b589fdc6898545b3f5131b4628917
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      BiteR_0: -4108476106904666922
+      BiteR_1: -8684595708678565403
+      BiteR_10: 6202500404133557743
+      BiteR_11: -3511810166212761536
+      BiteR_12: -2152264347574943828
+      BiteR_13: 7697670999862715990
+      BiteR_14: -7801893847993420641
+      BiteR_15: 7839596716779678587
+      BiteR_16: 7267630218737656878
+      BiteR_17: -6334788757337492436
+      BiteR_18: 3046481634089988119
+      BiteR_19: -947793568182261404
+      BiteR_2: -4963147241112752048
+      BiteR_20: -6357517458516048673
+      BiteR_21: -1251454205617482332
+      BiteR_22: 17546346207165972
+      BiteR_23: -4166556270376068914
+      BiteR_24: 5093175225169892310
+      BiteR_25: 4162359940482332020
+      BiteR_26: 7284294354917719338
+      BiteR_27: 6336869492560989235
+      BiteR_28: -3587808466820745438
+      BiteR_29: -6338260024769863982
+      BiteR_3: 4807762818532531199
+      BiteR_4: 3586054081881414152
+      BiteR_5: -8481428922111252391
+      BiteR_6: 2433605389433165631
+      BiteR_7: -1809315348227397707
+      BiteR_8: -8368985657833810483
+      BiteR_9: -1961848372687345114
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
